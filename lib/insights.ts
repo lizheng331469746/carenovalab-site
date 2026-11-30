@@ -10,6 +10,16 @@ export type InsightCategory = (typeof insightCategories)[number];
 
 export const insights = [
   {
+    slug: 'private-label-body-mist-cost-saudi-arabia',
+    category: 'OEM/ODM Knowledge',
+    categorySlug: 'oem-odm-knowledge',
+    title: 'How Much Does It Cost to Launch a Private Label Body Mist in Saudi Arabia?',
+    excerpt: 'A first-order budget for 500 bottles, how to choose a scent and spray pump, and who handles Saudi cosmetic notification.',
+    readTime: '2 min read',
+    published: 'November 30, 2026',
+    image: '/images/insights/saudi-body-mist/amber-spray-card.webp'
+  },
+  {
     slug: 'private-label-lip-balm-for-sensitive-lips',
     category: 'Ingredients & Formulation',
     categorySlug: 'ingredients-formulation',

@@ -1,0 +1,21 @@
+.article { max-width: 1180px; margin: 0 auto; padding: 32px 24px 72px; color: var(--ink); }
+.meta { display: flex; gap: .5rem; flex-wrap: wrap; align-items: baseline; margin-bottom: 16px; font-size: .875rem; color: #61574b; }
+.meta a:hover, .source a:hover { text-decoration: underline; }
+.hero { position: relative; background: #f4ede1; }
+.hero img, .figure img { display: block; width: 100%; height: auto; }
+.hero h1 { position: absolute; top: 50%; left: 5%; transform: translateY(-50%); width: 52%; max-width: 18em; margin: 0; font-size: clamp(1.85rem, 3.2vw, 2.95rem); line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; color: #28241f; }
+.copy { max-width: 720px; margin: 36px auto 0; }
+.copy p { margin: 0 0 1.1em; font-size: 1rem; line-height: 1.75; }
+.copy .lead { font-size: 1.12rem; }
+.copy h2 { margin: 1.55em 0 .6em; padding-left: .55em; border-left: 2px solid var(--gold); font-size: clamp(1.35rem, 2.3vw, 1.7rem); line-height: 1.22; letter-spacing: -.02em; }
+.figure { margin: 24px 0; }
+.figure figcaption, .copy .source { margin-top: .55rem; font-size: .86rem; line-height: 1.5; color: #615b52; }
+.source a { text-decoration: underline; text-underline-offset: 3px; }
+.contact { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+@media (max-width: 680px) {
+  .article { padding: 24px 20px 48px; }
+  .hero { background: transparent; }
+  .hero h1 { position: static; width: auto; max-width: none; transform: none; margin-top: 18px; font-size: clamp(1.85rem, 6vw, 2.2rem); }
+  .hero img { aspect-ratio: 2.35; object-fit: cover; object-position: 74% center; }
+  .copy { margin-top: 20px; }
+}

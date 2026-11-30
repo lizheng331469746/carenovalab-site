@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { InquiryButton } from '@/components/inquiry-provider';
 import { insights } from '@/lib/insights';
 import styles from './article.module.css';
 
@@ -52,6 +53,7 @@ export default function Page() {
           <p className={styles.byline}><time dateTime="2026-11-30">{article.published}</time> · {article.readTime}</p>
           <h1>{article.title}</h1>
           <p className={styles.lead}>Two bars can look much the same on the shelf. At the sink, one leaves your cheeks feeling tight. The other feels comfortable but sticks to the dish the next morning. How can a skincare brand spot those differences before placing an order?</p>
+          <a className={styles.jumpLink} href="#consult-our-team">Ask us about cleansing bar samples</a>
         </div>
         <img src={article.image} alt="Four unwrapped rectangular cleansing bars in ivory, beige and charcoal tones" width={1600} height={1200} fetchPriority="high" />
       </header>
@@ -113,6 +115,22 @@ export default function Page() {
             <li><strong>Compare formulas in a similar size and shape.</strong> Keep bar weight, shape and scent close in the first round. Once you have chosen the wash experience, compare moulds and packaging with that formula.</li>
             <li><strong>Try the bar where it will actually be used.</strong> For a hard-water market, wash with local tap water. For a travel bar, use it in the morning, pack it in its case, then open it that evening. Check for trapped water, sticking and how easily the bar lifts out.</li>
           </ol>
+        </section>
+
+        <section id="consult-our-team" className={styles.consultation} aria-labelledby="consultation-title">
+          <h2 id="consultation-title">Discuss your cleansing bar project</h2>
+          <p>Tell us where you plan to sell your bar and how you want skin to feel after rinsing. Our team can help you choose which formulas to sample first.</p>
+          <div className={styles.consultationActions}>
+            <InquiryButton
+              className="button button-gold"
+              context={{
+                source: `Insight: ${article.title}`,
+                product: 'Private label facial cleansing bar',
+                message: 'I would like to discuss facial cleansing bar formulas and samples with CareNova Lab.'
+              }}
+            >Consult Our Team</InquiryButton>
+            <Link className={styles.consultationLink} href="/start-your-project">Send a project brief</Link>
+          </div>
         </section>
         <aside className={styles.references} aria-label="Further reading">
           <p>Further reading</p>

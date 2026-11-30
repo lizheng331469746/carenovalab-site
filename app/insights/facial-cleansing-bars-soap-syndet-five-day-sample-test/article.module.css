@@ -21,6 +21,10 @@
 .mobileLabel { display: none; }
 .tips { padding-left: 1.45rem; }
 .tips li { padding-left: .2rem; margin-bottom: .8rem; }
+.jumpLink, .consultationLink { color: var(--ink); text-decoration: underline; text-underline-offset: .2em; }
+.jumpLink { display: inline-block; margin-top: 1rem; }
+.consultation { background: var(--paper-2); padding: clamp(1.2rem, 3vw, 2rem); scroll-margin-top: 7rem; }
+.consultationActions { display: flex; align-items: center; gap: .85rem 1.3rem; flex-wrap: wrap; }
 .references { padding-top: .9rem; border-top: 1px solid var(--line); }
 .references p, .references li { font-size: .85rem; color: #605c55; line-height: 1.55; }
 .references p { margin-bottom: .3rem; font-weight: 600; }

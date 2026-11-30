@@ -2,7 +2,55 @@ import Link from 'next/link';
 import { insights } from '@/lib/insights';
 import { InquiryButton } from '@/components/inquiry-provider';
 
-const bodies: Record<string, { intro:string; sections:{title:string; paragraphs:string[]; products?:{brand:string; name:string; image:string; alt:string; productUrl:string; sourceName:string; sourceUrl:string}[]}[]; solution:string; solutionHref:string; sources?:{label:string;url:string}[] }> = {
+const bodies: Record<string, { intro:string; sections:{title:string; paragraphs:string[]; details?:[string, string][]; products?:{brand:string; name:string; image:string; alt:string; productUrl:string; sourceName:string; sourceUrl:string}[]}[]; solution:string; solutionHref:string; sources?:{label:string;url:string}[] }> = {
+  'private-label-lip-balm-for-sensitive-lips': {
+    intro: 'If your customers read the ingredients on every lip balm they buy, start your private label brief with what they want to avoid and how they want the balm to feel. CareNova Lab helps you turn those preferences into a formula direction you can review before we make samples.',
+    sections: [
+      {
+        title: 'Start with what your customers want to avoid',
+        paragraphs: [
+          'Have your customers asked for a balm without fragrance or flavor? Do they dislike the cooling sensation of mint? Do they already avoid a particular ingredient? Those details give our lab something concrete to work with.',
+          'For an everyday balm designed with sensitive lips in mind, we can explore a formula without added fragrance, flavor, menthol or essential oils. Tell us about any ingredient exclusions or vegan requirements before sampling so the first round reflects your brief.'
+        ]
+      },
+      {
+        title: 'Decide how you want the balm to feel',
+        paragraphs: [
+          'One unscented balm might glide on easily and leave a light finish. Another might leave a richer coating. The right texture depends on when your customers will reach for it and how they like their lips to feel after application.',
+          'If you have a benchmark, tell us what you would keep and what you would change. “I like how easily it glides on, but I want less shine” gives our lab a specific target for the first samples.'
+        ]
+      },
+      {
+        title: 'Evaluate the formula and packaging together',
+        paragraphs: [
+          'This project offers two packaging options. When you review samples, compare first-swipe glide, shine, waxiness and how the balm feels before you want to reapply. Check that the packaging is easy to open, carry and use, and that it fits your planned price point.',
+          'Sensory feedback helps us decide what to adjust. If you plan to use a claim such as “suitable for sensitive lips,” discuss what finished-product evidence you will need for your target market before finalizing the label.'
+        ]
+      },
+      {
+        title: 'What it takes to start your project',
+        paragraphs: [
+          'Share your target customer, ingredient exclusions and preferred finish. We’ll propose a formula direction for your approval before sampling begins.'
+        ],
+        details: [
+          ['Minimum production order', '5,000 units for this lip balm project'],
+          ['Packaging options', 'Two options available'],
+          ['First sample set', 'Five samples with no sampling fee'],
+          ['Sample air shipping', 'USD 35 for the sample set'],
+          ['Sample preparation', 'Approximately 7 days after formula approval and shipping payment'],
+          ['Manufacturing partner certifications', 'GMPC and ISO 22716']
+        ]
+      },
+      {
+        title: 'Developing a wider sensitive-skin line?',
+        paragraphs: [
+          'We can use the same approach for fragrance-free facial cleansers, face creams and body lotions. Tell us who the product is for, what they struggle to find, and which format you want to launch first.'
+        ]
+      }
+    ],
+    solution: 'Private Label Lip Balm for Sensitive Lips',
+    solutionHref: '/contact'
+  },
   'global-anti-aging-skincare-market-2026': {
     "intro": "Anti-aging skincare is not running out of opportunities. It is changing what consumers expect from a product: visible results, comfortable daily use, stronger evidence and a routine that supports healthy-looking skin over time. For beauty brands, the next opportunity is not simply adding a higher concentration of a popular active. It is building a commercially viable age-support platform around the right consumer, market, formula, packaging and evidence.",
     "sections": [
@@ -292,6 +340,12 @@ export function InsightArticle({ slug }: { slug: string }) {
               </figure>)}
             </div> : null}
             {section.paragraphs.map(p => <p key={p}>{p}</p>)}
+            {section.details?.length ? <table className="insight-project-details" aria-label={section.title}>
+              <tbody>{section.details.map(([label, value]) => <tr key={label}>
+                <th scope="row">{label}</th>
+                <td>{value}</td>
+              </tr>)}</tbody>
+            </table> : null}
           </section>)}
           {body.sources?.length ? <section id="references" className="insight-simple-references"><h2>Sources & Further Reading</h2><ul>{body.sources.map(source => <li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a></li>)}</ul></section> : null}
         </div>

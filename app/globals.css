@@ -1375,6 +1375,9 @@ details p { margin: 15px 0 0; }
 .insight-simple-index a:hover { color: var(--gold-dark); }
 .insight-simple-intro { margin: 0 0 30px; color: var(--ink); font-size: .9rem; line-height: 1.82; }
 .insight-simple-body section { scroll-margin-top: 120px; }
+.insight-project-details { width: 100%; border-collapse: collapse; color: var(--ink); font-size: .9rem; }
+.insight-project-details th, .insight-project-details td { padding: .65rem .5rem; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.insight-project-details th { width: 42%; }
 .insight-simple-body h2 { max-width: none; margin: 34px 0 14px; padding-left: 13px; font-size: 1.45rem; line-height: 1.28; letter-spacing: -.02em; border-left: 2px solid var(--gold); }
 .insight-simple-body p { margin: 0 0 17px; color: var(--ink); font-size: .9rem; line-height: 1.82; }
 .insight-market-cta { padding: 0 0 58px; background: var(--white); color: var(--white); }

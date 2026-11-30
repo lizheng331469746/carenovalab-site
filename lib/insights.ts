@@ -10,6 +10,16 @@ export type InsightCategory = (typeof insightCategories)[number];
 
 export const insights = [
   {
+    slug: 'private-label-lip-balm-for-sensitive-lips',
+    category: 'Ingredients & Formulation',
+    categorySlug: 'ingredients-formulation',
+    title: 'How to Develop a Private Label Lip Balm for Sensitive Lips',
+    excerpt: 'Develop a private label lip balm for sensitive lips. Explore fragrance-free formula options, packaging, sample evaluation and a 5,000-unit MOQ.',
+    readTime: '3 min read',
+    published: 'November 30, 2026',
+    image: '/images/insights/heroes/ingredients-formulation.webp'
+  },
+  {
     "slug": "global-anti-aging-skincare-market-2026",
     "category": "Market Insights",
     "categorySlug": "market-insights",

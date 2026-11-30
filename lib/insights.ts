@@ -10,6 +10,16 @@ export type InsightCategory = (typeof insightCategories)[number];
 
 export const insights = [
   {
+    slug: 'facial-cleansing-bars-soap-syndet-five-day-sample-test',
+    category: 'Ingredients & Formulation',
+    categorySlug: 'ingredients-formulation',
+    title: 'How to Choose a Facial Cleansing Bar and Test the First Samples',
+    excerpt: 'Compare traditional soap, syndet and combination facial cleansing bars, then follow a five-day sample test for lather, after-feel and wear.',
+    readTime: '4 min read',
+    published: 'November 30, 2026',
+    image: '/images/insights/facial-cleansing-bars/01-facial-cleansing-bars.webp'
+  },
+  {
     slug: 'private-label-body-mist-cost-saudi-arabia',
     category: 'OEM/ODM Knowledge',
     categorySlug: 'oem-odm-knowledge',

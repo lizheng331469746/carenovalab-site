@@ -1,9 +1,10 @@
 import Link from 'next/link';
-import { Facebook, MapPin, Music2 } from 'lucide-react';
+import { Facebook, Instagram, MapPin, Music2 } from 'lucide-react';
 
 // Add only confirmed, public brand profile URLs here.
 const socialChannels = [
   { label: 'Facebook', Icon: Facebook, href: 'https://www.facebook.com/profile.php?id=61596720370593' },
+  { label: 'Instagram', Icon: Instagram, href: 'https://www.instagram.com/carenovalab/' },
   { label: 'TikTok', Icon: Music2, href: 'https://www.tiktok.com/@carenovalab' }
 ] as const;
 

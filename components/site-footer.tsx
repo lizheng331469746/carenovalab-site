@@ -1,11 +1,9 @@
 import Link from 'next/link';
-import { Instagram, Linkedin, MapPin, Music2, Youtube } from 'lucide-react';
+import { MapPin, Music2 } from 'lucide-react';
 
+// Add only confirmed, public brand profile URLs here.
 const socialChannels = [
-  { label: 'LinkedIn', Icon: Linkedin },
-  { label: 'Instagram', Icon: Instagram },
-  { label: 'YouTube', Icon: Youtube },
-  { label: 'TikTok', Icon: Music2 }
+  { label: 'TikTok', Icon: Music2, href: 'https://www.tiktok.com/@carenovalab' }
 ] as const;
 
 export function SiteFooter() {
@@ -56,10 +54,20 @@ export function SiteFooter() {
             <button type="submit">Subscribe</button>
           </form>
           <div className="footer-social-list" aria-label="CareNova Lab social channels">
-            {socialChannels.map(({ label, Icon }) => <div className="footer-social-item" key={label}>
-              <span><Icon aria-hidden="true" size={20} strokeWidth={1.8} /></span>
-              <small>{label}</small>
-            </div>)}
+            {socialChannels.map(({ label, Icon, href }) => (
+              <a
+                className="footer-social-item"
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Follow CareNova Lab on ${label} (opens in a new tab)`}
+                style={{ display: 'flex', margin: 0 }}
+              >
+                <span><Icon aria-hidden="true" size={20} strokeWidth={1.8} /></span>
+                <small>{label}</small>
+              </a>
+            ))}
           </div>
         </div>
       </div>

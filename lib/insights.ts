@@ -10,6 +10,16 @@ export type InsightCategory = (typeof insightCategories)[number];
 
 export const insights = [
   {
+    slug: 'future-of-beauty-innovation',
+    category: 'Market Insights',
+    categorySlug: 'market-insights',
+    title: 'The Next Decade of Beauty: From Ingredient Marketing to Science-Driven Product Innovation',
+    excerpt: 'Explore five emerging beauty development opportunities and how OEM/ODM brands can turn active ingredients, formulation science and measurable performance into differentiated products.',
+    readTime: '7 min read',
+    published: 'December 7, 2026',
+    image: '/images/insights/future-of-beauty-innovation/science-driven-cosmetic-product-innovation.webp'
+  },
+  {
     slug: 'innovative-serum-textures-private-label-skincare',
     category: 'Ingredients & Formulation',
     categorySlug: 'ingredients-formulation',

@@ -10,6 +10,16 @@ export type InsightCategory = (typeof insightCategories)[number];
 
 export const insights = [
   {
+    slug: 'innovative-serum-textures-private-label-skincare',
+    category: 'Ingredients & Formulation',
+    categorySlug: 'ingredients-formulation',
+    title: 'Beyond Active Ingredients: Four Innovative Serum Textures for Skincare Brands',
+    excerpt: 'Explore pearl-bead serums, PDRN-inspired ampoules, bi-phase oil serums and dual-layer cream serums, with practical OEM/ODM development and sampling advice.',
+    readTime: '6 min read',
+    published: 'December 7, 2026',
+    image: '/images/insights/serum-texture-innovation/serum-innovation-collection.png'
+  },
+  {
     slug: 'facial-cleansing-bars-soap-syndet-five-day-sample-test',
     category: 'Ingredients & Formulation',
     categorySlug: 'ingredients-formulation',

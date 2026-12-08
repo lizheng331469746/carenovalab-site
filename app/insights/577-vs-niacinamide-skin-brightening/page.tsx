@@ -189,6 +189,21 @@ export default function Page() {
           <ol>{refs.map(ref => <li key={ref.url}><a href={ref.url} target="_blank" rel="noreferrer">{ref.label}</a></li>)}</ol>
           <p style={{ fontWeight: 400 }}>This article is for cosmetic ingredient education and development reference. It does not provide medical advice or guarantee finished-product results.</p>
         </aside>
+        <section id="contact-willow" className={styles.consultation} aria-labelledby="contact-willow-title" style={{ marginTop: '2rem', marginBottom: 0 }}>
+          <span className="eyebrow">CARENOVA LAB · DIRECT CONTACT</span>
+          <h2 id="contact-willow-title">Let's develop your next skincare product</h2>
+          <p><strong>Willow Zheng</strong> · {siteConfig.consultants[0].title}</p>
+          <p>Discuss your target market, brightening formulation, samples, packaging and OEM/ODM project directly with Willow.</p>
+          <p><strong>WhatsApp:</strong> <a className={styles.consultationLink} href={'https://wa.me/' + siteConfig.consultants[0].phoneUrl}>{siteConfig.consultants[0].phoneDisplay}</a><br />
+            <strong>Email:</strong> <a className={styles.consultationLink} href={'mailto:' + siteConfig.email}>{siteConfig.email}</a><br />
+            <strong>WeChat:</strong> {siteConfig.wechat}<br />
+            <strong>Location:</strong> {siteConfig.location}</p>
+          <div className={styles.consultationActions}>
+            <a className="button button-gold" href={'https://wa.me/' + siteConfig.consultants[0].phoneUrl + '?text=' + encodeURIComponent('Hello Willow, I read the 577 vs Niacinamide article and would like to discuss a skincare OEM/ODM project.')} target="_blank" rel="noopener noreferrer">WhatsApp Willow</a>
+            <a className="button button-outline" href={'mailto:' + siteConfig.email + '?subject=' + encodeURIComponent('Brightening skincare OEM/ODM inquiry')}>Email Willow</a>
+            <Link className={styles.consultationLink} href="/start-your-project">Send a project brief</Link>
+          </div>
+        </section>
       </div>
     </article>
   );

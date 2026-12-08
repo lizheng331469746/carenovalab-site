@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">Two complementary brightening pathways</title><desc id="desc">577 inhibits melanin synthesis in melanocytes; niacinamide reduces transfer to keratinocytes.</desc>
+<rect width="1200" height="675" fill="#faf7f0"/>
+<text x="600" y="60" text-anchor="middle" font-size="34" font-family="Georgia,serif" fill="#332e27">Two complementary brightening pathways</text>
+<text x="600" y="94" text-anchor="middle" font-size="19" font-family="Arial,sans-serif" fill="#796b58">4-Butylresorcinol (577) and Niacinamide</text>
+<rect x="52" y="132" width="1096" height="406" rx="18" fill="#f1ddc8" stroke="#c9b598"/>
+<rect x="52" y="132" width="1096" height="50" rx="18" fill="#e4c5a7"/>
+<text x="600" y="163" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" fill="#5c4534">EPIDERMIS · Keratinocytes</text>
+<g fill="#eac9b0" stroke="#bf987f" stroke-width="2">
+<rect x="81" y="204" width="158" height="78" rx="28"/><rect x="254" y="204" width="158" height="78" rx="28"/><rect x="426" y="204" width="158" height="78" rx="28"/><rect x="600" y="204" width="158" height="78" rx="28"/><rect x="774" y="204" width="158" height="78" rx="28"/><rect x="948" y="204" width="170" height="78" rx="28"/>
+<rect x="115" y="298" width="158" height="78" rx="28"/><rect x="290" y="298" width="158" height="78" rx="28"/><rect x="795" y="298" width="158" height="78" rx="28"/><rect x="968" y="298" width="150" height="78" rx="28"/>
+</g>
+<g fill="#bf9077" opacity=".75"><ellipse cx="160" cy="242" rx="20" ry="13"/><ellipse cx="333" cy="242" rx="20" ry="13"/><ellipse cx="505" cy="242" rx="20" ry="13"/><ellipse cx="679" cy="242" rx="20" ry="13"/><ellipse cx="853" cy="242" rx="20" ry="13"/><ellipse cx="1032" cy="242" rx="20" ry="13"/><ellipse cx="194" cy="336" rx="20" ry="13"/><ellipse cx="370" cy="336" rx="20" ry="13"/><ellipse cx="873" cy="336" rx="20" ry="13"/><ellipse cx="1043" cy="336" rx="20" ry="13"/></g>
+<g stroke="#98704e" stroke-width="24" fill="none" stroke-linecap="round"><path d="M600 470 Q560 410 510 380 L443 331"/><path d="M600 470 Q635 410 700 360 L747 289"/><path d="M600 470 Q590 380 579 311 L559 263"/></g>
+<ellipse cx="600" cy="472" rx="74" ry="39" fill="#ae815b"/><ellipse cx="600" cy="472" rx="27" ry="17" fill="#76543d"/>
+<g fill="#63452e"><circle cx="559" cy="469" r="7"/><circle cx="639" cy="470" r="7"/><circle cx="588" cy="414" r="7"/><circle cx="565" cy="352" r="7"/><circle cx="706" cy="348" r="7"/><circle cx="733" cy="312" r="7"/><circle cx="506" cy="370" r="7"/><circle cx="470" cy="350" r="7"/><circle cx="457" cy="310" r="7"/><circle cx="745" cy="251" r="7"/></g>
+<rect x="85" y="412" width="340" height="90" rx="12" fill="#e8eced" stroke="#82969b"/><text x="255" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#354e55">577</text><text x="255" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#354e55">Inhibits melanin synthesis</text>
+<path d="M425 456 L526 470" stroke="#536b72" stroke-width="4" fill="none"/><path d="M529 455 V484" stroke="#536b72" stroke-width="7" stroke-linecap="round"/>
+<rect x="793" y="412" width="326" height="90" rx="12" fill="#eee9db" stroke="#a58a50"/><text x="956" y="445" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#775d2d">Niacinamide</text><text x="956" y="475" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#775d2d">Reduces melanosome transfer</text>
+<path d="M793 440 L754 395 L720 339" stroke="#a58a50" stroke-width="4" fill="none"/><path d="M704 349 L735 328" stroke="#a58a50" stroke-width="7" stroke-linecap="round"/>
+<text x="600" y="527" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#5c4534">Melanocyte</text>
+<text x="600" y="583" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#332e27">Different mechanisms · One formulation strategy</text>
+<text x="600" y="619" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#796b58">CARENOVA LAB  |  Ingredient education · Schematic illustration</text>
+</svg>

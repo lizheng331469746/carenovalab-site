@@ -10,6 +10,16 @@ export type InsightCategory = (typeof insightCategories)[number];
 
 export const insights = [
   {
+    slug: '577-vs-niacinamide-skin-brightening',
+    category: 'Ingredients & Formulation',
+    categorySlug: 'ingredients-formulation',
+    title: '577 vs Niacinamide: How to Develop Effective Skin Brightening and Dark Spot Correcting Products',
+    excerpt: 'Compare 577 (4-Butylresorcinol) and niacinamide for dark spot correction, skin brightening, formula stability and private label skincare development.',
+    readTime: '8 min read',
+    published: 'December 8, 2026',
+    image: '/images/insights/future-of-beauty-innovation/science-driven-cosmetic-product-innovation.webp'
+  },
+  {
     slug: 'future-of-beauty-innovation',
     category: 'Market Insights',
     categorySlug: 'market-insights',

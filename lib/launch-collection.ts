@@ -52,6 +52,11 @@ export const launchCollection: CollectionItem[] = [
           "type": "hero"
         },
         {
+          "src": "/images/products/launch-01/pdrn-ceramide-face-cream-2.webp",
+          "alt": "PDRN and Ceramides key ingredients infographic",
+          "type": "ingredient"
+        },
+        {
           "src": "/images/products/launch-01/pdrn-ceramide-face-cream-3.webp",
           "alt": "PDRN & Ceramide Face Cream — texture infographic",
           "type": "texture"
@@ -199,6 +204,11 @@ export const launchCollection: CollectionItem[] = [
           "src": "/images/products/launch-01/pomegranate-cleansing-balm-9.webp",
           "alt": "Pomegranate Cleansing Balm packaging concept",
           "type": "hero"
+        },
+        {
+          "src": "/images/products/launch-01/pomegranate-cleansing-balm-10.webp",
+          "alt": "Pink Pomegranate Cleansing Balm cleansing and makeup removal infographic",
+          "type": "ingredient"
         },
         {
           "src": "/images/products/launch-01/pomegranate-cleansing-balm-8.webp",
@@ -574,6 +584,11 @@ export const launchCollection: CollectionItem[] = [
           "src": "/images/products/launch-01/rosemary-hair-scalp-oil-21.webp",
           "alt": "Rosemary Hair & Scalp Oil packaging concept",
           "type": "hero"
+        },
+        {
+          "src": "/images/products/launch-01/rosemary-hair-scalp-oil-23.webp",
+          "alt": "Rosemary Hair & Scalp Oil botanical ingredients infographic",
+          "type": "ingredient"
         },
         {
           "src": "/images/products/launch-01/rosemary-hair-scalp-oil-22.webp",

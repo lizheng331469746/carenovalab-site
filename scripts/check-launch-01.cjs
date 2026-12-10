@@ -40,7 +40,7 @@ for(const item of launchCollection){
   imageCount++;
  }
 }
-assert.equal(imageCount,15);
+assert.equal(imageCount,18);
 assert(!launchCollection.some(p=>p.product.name==='Kojic Acid Body Lotion'));
 assert(allPaths.includes('/products/skincare/facial-cleansers/amino-acid-cleanser'));
-console.log('PASS: 9 unique product routes, catalog and sitemap, metadata, 15 WebP assets, external-storage paths, FAQs, MOQ and held draft.');
+console.log('PASS: 9 unique product routes, catalog and sitemap, metadata, 18 WebP assets, external-storage paths, FAQs, MOQ and held draft.');

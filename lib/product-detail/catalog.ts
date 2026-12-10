@@ -1,3 +1,4 @@
+import { launchCollection } from '@/lib/launch-collection';
 import { productCategories, type Product as CatalogProduct, type ProductCategory, type ProductGroup } from '@/lib/products';
 import { asset } from '@/lib/assets';
 import type { Product, ProductImage } from './types';
@@ -10,7 +11,9 @@ export function catalogProductPath(category: ProductCategory, group: ProductGrou
 }
 
 /** Add richer SKU data here without creating another page layout or changing URLs. */
-export const catalogDetailOverrides: Record<string, Partial<Product>> = {};
+export const catalogDetailOverrides: Record<string, Partial<Product>> = Object.fromEntries(
+  launchCollection.map(item => [item.detail.seo!.canonicalPath, item.detail])
+);
 
 export function toMasterProduct(category: ProductCategory, group: ProductGroup, item: CatalogProduct): Product {
   const path = catalogProductPath(category, group, item);

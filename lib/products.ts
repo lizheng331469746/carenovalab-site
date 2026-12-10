@@ -1,3 +1,4 @@
+import { launchCollection } from './launch-collection';
 import { cleansingProducts, makeupRemoverProducts } from './cleansing-collection';
 import { taxonomyGroupsByCategory } from './product-taxonomy';
 import { getSeedProducts } from './product-seed';
@@ -512,7 +513,8 @@ export const productCategories: ProductCategory[] = rawProductCategories.map((ca
       const existingProducts = sourceNames.flatMap(
         (sourceName) => category.groups.find((group) => group.name === sourceName)?.products ?? []
       );
-      const products = [...existingProducts, ...getSeedProducts(name)];
+      const collectionProducts = launchCollection.filter(item => item.category === category.slug && item.group === name).map(item => item.product);
+      const products = [...existingProducts, ...getSeedProducts(name), ...collectionProducts];
       return {
         name,
         products: [...new Map(products.map((product) => [product.name, product])).values()],

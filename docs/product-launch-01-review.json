@@ -1,0 +1,36 @@
+{
+  "published_concepts": 9,
+  "selected_images": 15,
+  "keyword_note": "Keyword candidates based on category terminology; no search volume or ranking claim.",
+  "drafts": [
+    {
+      "name": "Kojic Acid Body Lotion",
+      "status": "draft-not-published",
+      "reason": "Reference packaging contains a 5 Days claim and branding requiring confirmation.",
+      "keywords": [
+        "private label kojic acid body lotion",
+        "OEM kojic acid lotion manufacturer",
+        "custom body lotion packaging supplier"
+      ],
+      "source": "https://www.poleviewfactory.com/products/private-label-kojic-acid-body-lotion/",
+      "required": [
+        "Confirm supplied product and public image rights",
+        "Confirm final formula and packaging claims",
+        "Supply an approved product image"
+      ]
+    }
+  ],
+  "excluded_image_ids": [
+    2,
+    5,
+    6,
+    7,
+    10,
+    12,
+    13,
+    14,
+    20,
+    23,
+    26
+  ]
+}

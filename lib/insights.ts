@@ -17,7 +17,7 @@ export const insights = [
     excerpt: 'Develop private label kids sheet masks with custom cartoon prints, shaped sheets, ingredient stories and OEM/ODM packaging. Reference MOQ: 20,000 sheets; RMB 5–8 per five-sheet box.',
     readTime: '6 min read',
     published: 'December 10, 2026',
-    image: '/images/insights/custom-kids-sheet-mask/custom-kids-sheet-mask-collection.webp'
+    image: '/images/insights/heroes/oem-odm-knowledge.webp'
   },
   {
     slug: '577-vs-niacinamide-skin-brightening',

@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import Image from 'next/image';
 import Link from 'next/link';
 import { InquiryButton } from '@/components/inquiry-provider';
@@ -12,14 +14,18 @@ const path = '/insights/' + slug;
 const canonical = siteConfig.url.replace(/\/$/, '') + path;
 const date = '2026-12-10';
 const directory = '/images/insights/custom-kids-sheet-mask/';
+const hasImage = (file: string) => existsSync(join(process.cwd(), 'public', directory.slice(1), file));
+const heroFile = 'custom-kids-sheet-mask-collection.webp';
+const hasHero = hasImage(heroFile);
+const heroImage = hasHero ? directory + heroFile : '/images/insights/heroes/oem-odm-knowledge.webp';
 const heroAlt = 'Five original animal-themed kids sheet mask concepts with matching sachets, printed sheets and botanical ingredients';
 
 export const metadata: Metadata = {
   title: 'Custom Kids Sheet Mask Manufacturer | OEM, MOQ & Cost',
   description: article.excerpt,
   alternates: { canonical: path },
-  openGraph: { type: 'article', siteName: 'CareNova Lab', url: path, title: article.title, description: article.excerpt, publishedTime: date, images: [{ url: article.image, width: 1440, height: 1080, alt: heroAlt }] },
-  twitter: { card: 'summary_large_image', title: article.title, description: article.excerpt, images: [article.image] },
+  openGraph: { type: 'article', siteName: 'CareNova Lab', url: path, title: article.title, description: article.excerpt, publishedTime: date, images: [{ url: heroImage, alt: hasHero ? heroAlt : 'CareNova Lab OEM and ODM knowledge' }] },
+  twitter: { card: 'summary_large_image', title: article.title, description: article.excerpt, images: [heroImage] },
   robots: { index: true, follow: true }
 };
 
@@ -38,9 +44,10 @@ const faq = [
   ['Can the formula be fragrance-free?', 'Yes. A formula without added fragrance is a preferred development direction. A finished-product safety assessment and appropriate testing are still required.'],
   ['Are sheet masks necessary for children?', 'No. Gentle cleansing, moisturizing and sun protection remain the priorities. A sheet mask is an optional, occasional cosmetic product for an appropriately assessed age group, with adult supervision.']
 ];
-const jsonLd = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: article.title, description: article.excerpt, image: siteConfig.url.replace(/\/$/, '') + article.image, datePublished: date, dateModified: date, author: { '@type': 'Organization', name: 'CareNova Lab', url: siteConfig.url + '/about' }, publisher: { '@type': 'Organization', name: 'CareNova Lab', url: siteConfig.url }, mainEntityOfPage: { '@type': 'WebPage', '@id': canonical }, articleSection: article.category, inLanguage: 'en' };
+const jsonLd = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: article.title, description: article.excerpt, image: siteConfig.url.replace(/\/$/, '') + heroImage, datePublished: date, dateModified: date, author: { '@type': 'Organization', name: 'CareNova Lab', url: siteConfig.url + '/about' }, publisher: { '@type': 'Organization', name: 'CareNova Lab', url: siteConfig.url }, mainEntityOfPage: { '@type': 'WebPage', '@id': canonical }, articleSection: article.category, inLanguage: 'en' };
 
 function Figure({ file, alt, caption }: { file: string; alt: string; caption: string }) {
+  if (!hasImage(file)) return null;
   return <figure><Image src={directory + file} alt={alt} width={1440} height={1080} sizes="(max-width: 700px) 100vw, 900px" style={{ aspectRatio: '4 / 3', objectFit: 'contain' }} /><figcaption>{caption}</figcaption></figure>;
 }
 
@@ -48,9 +55,9 @@ export default function Page() {
   return <article className={styles.article}>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
     <nav className={styles.meta} aria-label="Article navigation"><Link href="/insights">Insights</Link><span aria-hidden="true">/</span><Link href="/insights/oem-odm-knowledge">OEM/ODM Knowledge</Link></nav>
-    <header className={styles.hero}><div><p className={styles.byline}>CareNova Lab Product Development Team · <time dateTime={date}>{article.published}</time> · {article.readTime}</p><h1>{article.title}</h1><p className={styles.lead}>Develop an original kids’ sheet mask collection by connecting gentle formulation, child-sized printed sheets, character design and a memorable ingredient story. Our reference MOQ is 20,000 sheets, with a five-sheet box starting at an indicative RMB 5–8 ex-factory.</p><a className={styles.jumpLink} href="#project-cost">Explore MOQ and manufacturing costs</a></div><Image src={article.image} alt={heroAlt} width={1440} height={1080} sizes="(max-width: 700px) 100vw, 540px" style={{ aspectRatio: '4 / 3', objectFit: 'contain' }} priority /></header>
+    <header className={styles.hero} style={!hasHero ? { gridTemplateColumns: "minmax(0, 1fr)" } : undefined}><div><p className={styles.byline}>CareNova Lab Product Development Team · <time dateTime={date}>{article.published}</time> · {article.readTime}</p><h1>{article.title}</h1><p className={styles.lead}>Develop an original kids’ sheet mask collection by connecting gentle formulation, child-sized printed sheets, character design and a memorable ingredient story. Our reference MOQ is 20,000 sheets, with a five-sheet box starting at an indicative RMB 5–8 ex-factory.</p><a className={styles.jumpLink} href="#project-cost">Explore MOQ and manufacturing costs</a></div>{hasHero && <Image src={heroImage} alt={heroAlt} width={1440} height={1080} sizes="(max-width: 700px) 100vw, 540px" style={{ aspectRatio: '4 / 3', objectFit: 'contain' }} priority />}</header>
     <div className={styles.copy}>
-      <p style={{fontSize: '.88rem', opacity: .8}}>Product, ingredient and production images in this article are AI-generated concept illustrations, not photographs of tested products or our manufacturing facilities.</p>
+      {hasHero && <p style={{fontSize: '.88rem', opacity: .8}}>Product, ingredient and production images in this article are AI-generated concept illustrations, not photographs of tested products or our manufacturing facilities.</p>}
       <section><h2>01. Start with the audience, not the cartoon</h2><p>A kids’ sheet mask should not simply be a smaller adult facial mask. For a children’s care brand, the development brief needs to identify the intended age range, target market, use conditions, skin comfort, facial fit and retail positioning before any artwork is approved.</p><p>Rather than targeting anti-aging, skin whitening or exfoliation, prioritize simple moisturizing and comfort-focused cosmetic benefits. Sheet masks are optional occasional products, not an essential part of children's daily skincare. A proposed age range such as 6–12 years must be validated through the finished-product safety assessment before it appears on the label.</p><p>In hot, humid markets such as Cambodia and other parts of Southeast Asia, a lightweight, low-residue essence and a comfortable sheet may be useful directions to explore. Parents should be able to understand the product’s purpose, ingredients and safe use conditions at a glance.</p></section>
       <section><h2>02. Choose a gentle formulation and a clear ingredient story</h2><p>Keep the ingredient system focused. Start with suitable humectants and a carefully selected preservation system, then explore a limited number of distinctive ingredients. Avoid adding fragrance, essential oils, strong exfoliating acids or intense cooling agents simply for marketing appeal. Botanical origin alone does not establish suitability for children.</p>
         <table><thead><tr><th scope="col">Ingredient concept</th><th scope="col">Development direction</th></tr></thead><tbody>{[['Aloe vera, betaine','Lightweight moisture and comfort'],['Oat beta-glucan, panthenol','Moisturizing and soothing care'],['Ceramide NP, squalane','Lipid-based moisturizing support'],['Sodium hyaluronate, trehalose','Water-based hydration'],['Bamboo, rice or coconut-derived extracts','Distinctive botanical story paired with a suitable moisturizing base']].map(([name, benefit])=><tr key={name}><th scope="row">{name}</th><td>{benefit}</td></tr>)}</tbody></table>

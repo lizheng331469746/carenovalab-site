@@ -121,7 +121,7 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
   const merged = { ...product, ...catalogDetailOverrides[path] };
   if (path !== '/products/skincare/facial-cleansers/amino-acid-cleanser') return merged;
   // Keep the currently published gallery until all new local assets are present.
-  if (!aminoCleanserGallery.every(photo => photo.src && existsSync(join(process.cwd(), 'public', photo.src.replace(/^\\//, ''))))) return merged;
+  if (!aminoCleanserGallery.every(photo => photo.src && existsSync(join(process.cwd(), 'public', photo.src.slice(1))))) return merged;
   const heroImage = aminoCleanserGallery[0];
   return { ...merged, heroImage, gallery: aminoCleanserGallery, seo: { ...merged.seo, image: heroImage } };
 }

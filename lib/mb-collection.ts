@@ -160,7 +160,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l02/mb-l02-rice-ceramide-brightening-milky-toner-03-lifestyle.webp",
+        "src": "/images/products/mb-l02/mb-l02-z.webp",
         "alt": "Rice & Ceramide Brightening Milky Toner texture and detail"
       },
       "customizationIntro": {
@@ -386,7 +386,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l03/mb-l03-vitamin-c-niacinamide-txa-brightening-serum-03-lifestyle.webp",
+        "src": "/images/products/mb-l03/mb-l03-z.webp",
         "alt": "Vitamin C, Niacinamide & TXA Brightening Serum texture and detail"
       },
       "customizationIntro": {
@@ -617,7 +617,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l04/mb-l04-7-percent-arbutin-4-percent-tranexamic-acid-brightening-cream-03-lifestyle.webp",
+        "src": "/images/products/mb-l04/mb-l04-z.webp",
         "alt": "7% Arbutin & 4% Tranexamic Acid Brightening Cream texture and detail"
       },
       "customizationIntro": {
@@ -843,7 +843,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l05/mb-l05-vitamin-c-3d-hydrating-brightening-sheet-mask-02-detail.webp",
+        "src": "/images/products/mb-l05/mb-l05-z.webp",
         "alt": "Vitamin C 3D Hydrating Brightening Sheet Mask texture and detail"
       },
       "customizationIntro": {
@@ -1069,7 +1069,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l06/mb-l06-vitamin-c-txa-brightening-toner-pads-02-detail.webp",
+        "src": "/images/products/mb-l06/mb-l06-z.webp",
         "alt": "Vitamin C & TXA Brightening Toner Pads texture and detail"
       },
       "customizationIntro": {
@@ -1290,7 +1290,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l07/mb-l07-thiamidol-hyaluronic-acid-brightening-eye-cream-02-detail.webp",
+        "src": "/images/products/mb-l07/mb-l07-z.webp",
         "alt": "Thiamidol & Hyaluronic Acid Brightening Eye Cream texture and detail"
       },
       "customizationIntro": {
@@ -1526,7 +1526,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l08/mb-l08-yuzu-vitamin-c-brightening-sleeping-mask-02-detail.webp",
+        "src": "/images/products/mb-l08/mb-l08-z.webp",
         "alt": "Yuzu Vitamin C Brightening Sleeping Mask texture and detail"
       },
       "customizationIntro": {
@@ -1752,7 +1752,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l09/mb-l09-kojic-acid-turmeric-lemon-brightening-soap-02-detail.webp",
+        "src": "/images/products/mb-l09/mb-l09-z.webp",
         "alt": "Kojic Acid, Turmeric & Lemon Brightening Soap texture and detail"
       },
       "customizationIntro": {
@@ -1967,7 +1967,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l10/mb-l10-glutathione-brightening-cleansing-bar-02-detail.webp",
+        "src": "/images/products/mb-l10/mb-l10-z.webp",
         "alt": "Glutathione Brightening Cleansing Bar texture and detail"
       },
       "customizationIntro": {
@@ -2188,7 +2188,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l11/mb-l11-saffron-safflower-brightening-soap-02-detail.webp",
+        "src": "/images/products/mb-l11/mb-l11-z.webp",
         "alt": "Saffron & Safflower Brightening Soap texture and detail"
       },
       "customizationIntro": {
@@ -2409,7 +2409,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l12/mb-l12-amino-acid-activated-charcoal-brightening-soap-02-detail.webp",
+        "src": "/images/products/mb-l12/mb-l12-z.webp",
         "alt": "Amino Acid & Activated Charcoal Brightening Soap texture and detail"
       },
       "customizationIntro": {
@@ -2640,7 +2640,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l13/mb-l13-tallow-olive-oil-nourishing-cleansing-bar-02-detail.webp",
+        "src": "/images/products/mb-l13/mb-l13-z.webp",
         "alt": "Tallow & Olive Oil Nourishing Cleansing Bar texture and detail"
       },
       "customizationIntro": {
@@ -2861,7 +2861,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l14/mb-l14-vitamin-c-niacinamide-brightening-body-wash-02-detail.webp",
+        "src": "/images/products/mb-l14/mb-l14-z.webp",
         "alt": "Vitamin C & Niacinamide Brightening Body Wash texture and detail"
       },
       "customizationIntro": {
@@ -3092,7 +3092,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l15/mb-l15-vitamin-c-niacinamide-even-tone-body-lotion-02-detail.webp",
+        "src": "/images/products/mb-l15/mb-l15-z.webp",
         "alt": "Vitamin C & Niacinamide Even-Tone Body Lotion texture and detail"
       },
       "customizationIntro": {
@@ -3318,7 +3318,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l16/mb-l16-2-percent-niacinamide-aha-kakadu-plum-body-cream-02-detail.webp",
+        "src": "/images/products/mb-l16/mb-l16-z.webp",
         "alt": "2% Niacinamide, AHA & Kakadu Plum Body Cream texture and detail"
       },
       "customizationIntro": {
@@ -3549,7 +3549,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l17/mb-l17-alpha-arbutin-manuka-honey-nourishing-face-cream-02-detail.webp",
+        "src": "/images/products/mb-l17/mb-l17-z.webp",
         "alt": "Alpha Arbutin & Manuka Honey Nourishing Face Cream texture and detail"
       },
       "customizationIntro": {
@@ -3785,7 +3785,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l18/mb-l18-rosehip-sea-buckthorn-brightening-face-body-oil-02-detail.webp",
+        "src": "/images/products/mb-l18/mb-l18-z.webp",
         "alt": "Rosehip & Sea Buckthorn Brightening Face & Body Oil texture and detail"
       },
       "customizationIntro": {
@@ -4016,7 +4016,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l19/mb-l19-vitamin-c-shea-butter-brightening-sugar-scrub-02-detail.webp",
+        "src": "/images/products/mb-l19/mb-l19-z.webp",
         "alt": "Vitamin C & Shea Butter Brightening Sugar Scrub texture and detail"
       },
       "customizationIntro": {
@@ -4252,7 +4252,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l20/mb-l20-kojic-acid-turmeric-exfoliating-body-spray-02-detail.webp",
+        "src": "/images/products/mb-l20/mb-l20-z.webp",
         "alt": "Kojic Acid & Turmeric Exfoliating Body Spray texture and detail"
       },
       "customizationIntro": {
@@ -4473,7 +4473,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l21/mb-l21-vitamin-c-turmeric-brightening-body-oil-02-detail.webp",
+        "src": "/images/products/mb-l21/mb-l21-z.webp",
         "alt": "Vitamin C & Turmeric Brightening Body Oil texture and detail"
       },
       "customizationIntro": {
@@ -4704,7 +4704,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l22/mb-l22-5-percent-aha-vitamin-c-ceramides-underarm-brightening-roll-on-02-detail.webp",
+        "src": "/images/products/mb-l22/mb-l22-z.webp",
         "alt": "5% AHA, Vitamin C & Ceramides Underarm Brightening Roll-On texture and detail"
       },
       "customizationIntro": {
@@ -4935,7 +4935,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l23/mb-l23-aluminum-free-whole-body-brightening-deodorant-cream-02-detail.webp",
+        "src": "/images/products/mb-l23/mb-l23-z.webp",
         "alt": "Aluminum-Free Whole Body Brightening Deodorant Cream texture and detail"
       },
       "customizationIntro": {
@@ -5149,7 +5149,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l24/mb-l24-underarm-brightening-serum-cream-02-detail.webp",
+        "src": "/images/products/mb-l24/mb-l24-z.webp",
         "alt": "Underarm Brightening Serum Cream texture and detail"
       },
       "customizationIntro": {
@@ -5370,7 +5370,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l25/mb-l25-10-percent-aha-3-percent-niacinamide-knee-neck-elbow-brightening-cream-02-detail.webp",
+        "src": "/images/products/mb-l25/mb-l25-z.webp",
         "alt": "10% AHA & 3% Niacinamide Knee, Neck & Elbow Brightening Cream texture and detail"
       },
       "customizationIntro": {
@@ -5606,7 +5606,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l26/mb-l26-bha-niacinamide-panthenol-back-body-clear-mist-02-detail.webp",
+        "src": "/images/products/mb-l26/mb-l26-z.webp",
         "alt": "BHA, Niacinamide & Panthenol Back Body Clear Mist texture and detail"
       },
       "customizationIntro": {
@@ -5837,7 +5837,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l27/mb-l27-3-percent-glycolic-acid-kojic-acid-turmeric-pads-02-detail.webp",
+        "src": "/images/products/mb-l27/mb-l27-z.webp",
         "alt": "3% Glycolic Acid Kojic Acid & Turmeric Pads texture and detail"
       },
       "customizationIntro": {
@@ -6046,7 +6046,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l28/mb-l28-targeted-brightening-serum-stick-02-detail.webp",
+        "src": "/images/products/mb-l28/mb-l28-z.webp",
         "alt": "Targeted Brightening Serum Stick texture and detail"
       },
       "customizationIntro": {
@@ -6255,7 +6255,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l29/mb-l29-post-hair-removal-soothing-brightening-serum-02-detail.webp",
+        "src": "/images/products/mb-l29/mb-l29-z.webp",
         "alt": "Post-Hair-Removal Soothing Brightening Serum texture and detail"
       },
       "customizationIntro": {
@@ -6464,7 +6464,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l30/mb-l30-brightening-nourishing-hand-cream-02-detail.webp",
+        "src": "/images/products/mb-l30/mb-l30-z.webp",
         "alt": "Brightening Nourishing Hand Cream texture and detail"
       },
       "customizationIntro": {
@@ -6673,7 +6673,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l31/mb-l31-brightening-nourishing-hand-mask-02-detail.webp",
+        "src": "/images/products/mb-l31/mb-l31-z.webp",
         "alt": "Brightening Nourishing Hand Mask texture and detail"
       },
       "customizationIntro": {
@@ -6882,7 +6882,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l32/mb-l32-brightening-moisturizing-foot-cream-02-detail.webp",
+        "src": "/images/products/mb-l32/mb-l32-z.webp",
         "alt": "Brightening Moisturizing Foot Cream texture and detail"
       },
       "customizationIntro": {
@@ -7091,7 +7091,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l33/mb-l33-brightening-moisturizing-lip-care-balm-02-detail.webp",
+        "src": "/images/products/mb-l33/mb-l33-z.webp",
         "alt": "Brightening Moisturizing Lip Care Balm texture and detail"
       },
       "customizationIntro": {
@@ -7317,7 +7317,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l34/mb-l34-vitamin-c-niacinamide-brightening-facial-sunscreen-02-detail.webp",
+        "src": "/images/products/mb-l34/mb-l34-z.webp",
         "alt": "Vitamin C & Niacinamide Brightening Facial Sunscreen texture and detail"
       },
       "customizationIntro": {
@@ -7532,7 +7532,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l35/mb-l35-brightening-body-sunscreen-lotion-02-detail.webp",
+        "src": "/images/products/mb-l35/mb-l35-z.webp",
         "alt": "Brightening Body Sunscreen Lotion texture and detail"
       },
       "customizationIntro": {
@@ -7747,7 +7747,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l36/mb-l36-brightening-spf-hand-cream-02-detail.webp",
+        "src": "/images/products/mb-l36/mb-l36-z.webp",
         "alt": "Brightening SPF Hand Cream texture and detail"
       },
       "customizationIntro": {
@@ -7956,7 +7956,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l37/mb-l37-after-sun-soothing-hydrating-gel-02-detail.webp",
+        "src": "/images/products/mb-l37/mb-l37-z.webp",
         "alt": "After-Sun Soothing Hydrating Gel texture and detail"
       },
       "customizationIntro": {
@@ -8165,7 +8165,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l38/mb-l38-brightening-body-tone-up-cream-02-detail.webp",
+        "src": "/images/products/mb-l38/mb-l38-z.webp",
         "alt": "Brightening Body Tone-Up Cream texture and detail"
       },
       "customizationIntro": {
@@ -8374,7 +8374,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l39/mb-l39-leg-tone-up-makeup-spray-02-detail.webp",
+        "src": "/images/products/mb-l39/mb-l39-z.webp",
         "alt": "Leg Tone-Up Makeup Spray texture and detail"
       },
       "customizationIntro": {
@@ -8595,7 +8595,7 @@ export const mbCollection: CollectionItem[] = [
         ]
       },
       "textureImage": {
-        "src": "/images/products/mb-l40/mb-l40-body-shimmer-highlighting-oil-02-detail.webp",
+        "src": "/images/products/mb-l40/mb-l40-z.webp",
         "alt": "Body Shimmer Highlighting Oil texture and detail"
       },
       "customizationIntro": {

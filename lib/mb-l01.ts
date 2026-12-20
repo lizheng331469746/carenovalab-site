@@ -140,7 +140,7 @@ export const mbL01: CollectionItem = {
       ]
     },
     "textureImage": {
-      "src": "/images/products/mb-l01/mb-l01-pdrn-glutathione-capsule-foam-cleanser-02-product-texture.webp",
+      "src": "/images/products/mb-l01/mb-l01-z.webp",
       "alt": "Pink microcapsule cleanser texture"
     },
     "customizationIntro": {

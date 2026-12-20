@@ -25,11 +25,60 @@ export function FeatureGrid({ items, compact = false }: { items: ProductFeature[
     <h3>{item.title}</h3><p>{item.description}</p>
   </article>)}</div>;
 }
+
+function BenefitsAndFormula({ product }: { product: Product }) {
+  const benefitItems = (product.benefits ?? []).slice(0, 3);
+  const formulaFacts = product.formulaFacts ?? [
+    { label: 'Product form', value: 'Capsule foam cleanser' },
+    { label: 'Suggested capacity', value: '120 g / 4.23 oz.' },
+    { label: 'Targets', value: 'Dull-looking, uneven and dehydrated skin' },
+    { label: 'Skin type', value: 'Suitable for most skin types' },
+    { label: 'Formula standards', value: 'Customizable formula; fragrance, color and texture options' },
+    { label: 'Factory & documents', value: 'ISO 22716, GMPC, MSDS Available, COA Available, FDA Registered Factory' }
+  ];
+  return <>
+    <div className={styles.benefitCards}>{benefitItems.map((item, index) => <article className={styles.benefitCard} key={item.title}>
+      <span className={styles.benefitNumber}>{String(index + 1).padStart(2, '0')}</span>
+      <h3>{item.title}</h3><p>{item.description}</p>
+    </article>)}</div>
+    {product.fullIngredients && <details className={styles.formulaDetails}>
+      <summary>Formula details &amp; full ingredient list</summary>
+      <div className={styles.formulaGrid}>{formulaFacts.map(({ label, value }) => <div key={label}><span>{label}</span><strong>{value}</strong></div>)}</div>
+      <p className={styles.inci}><b>INCI</b> {product.fullIngredients}</p>
+    </details>}
+  </>;
+}
+
+function OverviewAndTexture({ product }: { product: Product }) {
+  const overview = product.overview;
+  const texture = product.texture;
+  const textureRows = product.slug === 'pdrn-glutathione-capsule-foam-cleanser'
+    ? [['Appearance', 'Soft pink cream with visible capsules'], ['Texture', 'Rich, creamy and smooth'], ['Foam', 'Fine, soft microfoam'], ['After-feel', 'Clean, soft and moisturized']]
+    : (texture?.attributes ?? []).map(item => {
+      const [label, ...value] = item.split(':');
+      return [label.trim(), value.join(':').trim() || item];
+    });
+  const sensoryText = product.slug === 'pdrn-glutathione-capsule-foam-cleanser'
+    ? 'The rich, smooth cream spreads comfortably across damp skin, while visible pink microcapsules add a distinctive visual element to the cleansing ritual. When mixed with water, the creamy formula transforms into fine, delicate microfoam that gently removes daily impurities. After rinsing, the skin feels clean, soft and moisturized.'
+    : texture?.description || overview?.description || '';
+  return <section id="product-overview" aria-labelledby="product-overview-title" className={styles.combinedSection}>
+    <span className="eyebrow">Product Overview · Texture &amp; Experience</span>
+    <h2 id="product-overview-title">Product Overview &amp; Texture</h2>
+    <div className={styles.combinedDetail}>
+      <div className={styles.combinedCopy}><h3 className={styles.editorial}>{overview?.heading}</h3><p>{overview?.description}</p>
+        <h3 className={styles.editorial}>Texture &amp; Experience</h3>
+        <dl className={styles.textureFacts}>{textureRows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
+      </div>
+      <div className={styles.combinedImage}>{product.textureImage?.src && <ProductMedia image={product.textureImage} />}</div>
+    </div>
+    <p className={styles.sensoryExperience}><strong>Sensory Experience:</strong> The rich, smooth cream spreads comfortably across damp skin, while visible pink microcapsules add a distinctive visual element to the cleansing ritual. When mixed with water, the creamy formula transforms into fine, delicate microfoam that gently removes daily impurities. After rinsing, the skin feels clean, soft and moisturized.</p>
+  </section>;
+}
 export function ProductActions({ product }: { product: Product }) {
   if (!product.cta || !hasSectionData(product.cta)) return null;
   return <div className={styles.actions}>
     <InquiryButton className="button button-dark" context={{ product: product.name, source: `Product Detail: ${product.slug}` }}>{product.cta.inquiryLabel}</InquiryButton>
-    <Link className="button button-outline" href="/start-your-project">{product.cta.projectLabel}</Link>
+    {product.cta.projectAction === 'inquiry' ? <InquiryButton className="button button-outline" context={{ product: product.name, source: `Get a Quote: ${product.slug}` }}>{product.cta.projectLabel}</InquiryButton> : <Link className="button button-outline" href="/start-your-project">{product.cta.projectLabel}</Link>}
   </div>;
 }
 function SupportList({ items }: { items: SupportItem[] }) {
@@ -74,6 +123,7 @@ export function ManufacturingSupport({ data }: { data: Manufacturing }) {
 }
 export function ProductDetail({ product: input }: { product: Product }) {
   const product = displayProduct(input);
+  const isMbLaunchProduct = product.template === 'mb-launch' || product.slug === 'pdrn-glutathione-capsule-foam-cleanser';
   const faq = (product.faq ?? []).filter(item => item.question.trim() && item.answer.trim());
   const overview = product.overview;
   const texture = product.texture;
@@ -91,21 +141,22 @@ export function ProductDetail({ product: input }: { product: Product }) {
           <ProductActions product={product} />
         </div>
       </section>
-      {(!!product.benefits?.length) && <ProductSection id="key-benefits" eyebrow="Product Benefits" title="Key Benefits"><FeatureGrid items={product.benefits ?? []} /></ProductSection>}
-      {(hasSectionData(overview) || !!product.overviewImage?.src) && <ProductSection id="product-overview" eyebrow="Product Overview" title="Product Overview"><div className={styles.split}>
+      {(!!product.benefits?.length) && <ProductSection id="key-benefits" eyebrow="Product Benefits" title="Key Benefits">{isMbLaunchProduct ? <BenefitsAndFormula product={product} /> : <FeatureGrid items={product.benefits ?? []} />}</ProductSection>}
+      {isMbLaunchProduct && <OverviewAndTexture product={product} />}
+      {!isMbLaunchProduct && (hasSectionData(overview) || !!product.overviewImage?.src) && <ProductSection id="product-overview" eyebrow="Product Overview" title="Product Overview"><div className={product.overviewImage?.src ? styles.split : styles.textOnlySection}>
         <div><h3 className={styles.editorial}>{overview?.heading}</h3><p>{overview?.description}</p><ProductFacts items={overview?.attributes ?? []} /></div>
-        <ProductMedia image={product.overviewImage ?? { alt: product.name }} />
+        {product.overviewImage?.src && <ProductMedia image={product.overviewImage} />}
       </div></ProductSection>}
-      {(!!product.ingredients?.length) && <ProductSection id="key-ingredients" eyebrow="Formula & Ingredients" title="Key Ingredients">
+      {(!!product.ingredients?.length && !isMbLaunchProduct) && <ProductSection id="key-ingredients" eyebrow="Formula & Ingredients" title="Key Ingredients">
         <p className={styles.intro}>{product.ingredientIntroduction}</p>
-        <div className={styles.cards}>{(product.ingredients ?? []).map(ingredient => <article className={styles.ingredient} key={ingredient.name}>
-          <ProductMedia image={ingredient.image ?? { alt: ingredient.name, caption: ingredient.name }} />
+        <div className={product.ingredientPresentation === 'text' ? styles.compactCards : styles.cards}>{(product.ingredients ?? []).map(ingredient => <article className={product.ingredientPresentation === 'text' ? styles.card : styles.ingredient} key={ingredient.name}>
+          {product.ingredientPresentation !== 'text' && <ProductMedia image={ingredient.image ?? { alt: ingredient.name, caption: ingredient.name }} />}
           <span className={styles.status}>{ingredient.status === 'confirmed' ? 'Confirmed ingredient' : 'Proposed ingredient'}</span>
           <h3>{ingredient.name}</h3><p>{ingredient.description}</p>
         </article>)}</div>
       </ProductSection>}
-      {(hasSectionData(texture) || !!product.textureImage?.src) && <ProductSection id="texture-experience" eyebrow="Texture & Experience" title="Texture & Experience"><div className={styles.split}>
-        <ProductMedia image={product.textureImage ?? { alt: product.name }} /><div><h3 className={styles.editorial}>{texture?.heading}</h3><p>{texture?.description}</p><ul className={styles.textureList}>{(texture?.attributes ?? []).map(item => <li key={item}>{item}</li>)}</ul></div>
+      {!isMbLaunchProduct && (hasSectionData(texture) || !!product.textureImage?.src) && <ProductSection id="texture-experience" eyebrow="Texture & Experience" title="Texture & Experience"><div className={product.textureImage?.src ? styles.split : styles.textOnlySection}>
+        {product.textureImage?.src && <ProductMedia image={product.textureImage} />}<div><h3 className={styles.editorial}>{texture?.heading}</h3><p>{texture?.description}</p><ul className={styles.textureList}>{(texture?.attributes ?? []).map(item => <li key={item}>{item}</li>)}</ul></div>
       </div></ProductSection>}
       {(!!product.customization?.length) && <ProductSection id="customization" eyebrow="OEM / ODM" title="OEM/ODM Customization">{product.customizationIntro && <div className={styles.customizationIntro}><h3>{product.customizationIntro.heading}</h3><p>{product.customizationIntro.description}</p></div>}<FeatureGrid items={product.customization ?? []} compact /></ProductSection>}
       {(!!product.packagingOptions?.length) && <ProductSection id="packaging-options" eyebrow="Packaging" title="Packaging Options">
@@ -118,12 +169,14 @@ export function ProductDetail({ product: input }: { product: Product }) {
           ]} /><p>{option.description}</p>
         </article>)}</div>
       </ProductSection>}
-      {(hasSectionData(product.manufacturing)) && <ProductSection id="manufacturing-compliance" eyebrow="Manufacturing" title="Manufacturing & Compliance"><ManufacturingSupport data={product.manufacturing ?? {}} /></ProductSection>}
+      {!isMbLaunchProduct && hasSectionData(product.manufacturing) && <ProductSection id="manufacturing-compliance" eyebrow="Manufacturing" title="Manufacturing & Compliance"><ManufacturingSupport data={product.manufacturing ?? {}} /></ProductSection>}
       {(!!product.specifications?.length) && <ProductSection id="product-specifications" eyebrow="Product Details" title="Product Specifications"><ProductSpecifications items={product.specifications ?? []} /></ProductSection>}
+      {product.fullIngredients && !isMbLaunchProduct && <ProductSection id="full-ingredients" eyebrow="Formula" title="Full Ingredients"><div className={styles.faq}><details><summary>View full ingredient list (INCI)</summary><p>{product.fullIngredients}</p></details></div></ProductSection>}
       {(faq.length > 0) && <ProductSection id="faq" eyebrow="FAQ" title="Frequently Asked Questions"><div className={styles.faq}>{faq.map(item => <details key={item.question}><summary>{item.question}</summary><p>{item.answer}</p></details>)}</div></ProductSection>}
-      {product.cta && hasSectionData(product.cta) && <section id="start-project" className={styles.cta} aria-labelledby="project-title"><span className="eyebrow">Start Your Project</span><h2 id="project-title">{product.cta.heading}</h2><p>{product.cta.description}</p><ProductActions product={product} /><Link className={styles.explore} href="/contact">{product.cta.contactLabel} →</Link></section>}
+      {product.cta && hasSectionData(product.cta) && <section id="start-project" className={`${styles.cta} ${isMbLaunchProduct ? styles.ctaCompact : ''}`} aria-labelledby="project-title">{!isMbLaunchProduct && <span className="eyebrow">Start Your Project</span>}<h2 id="project-title">{product.cta.heading}</h2><p>{product.cta.description}</p><ProductActions product={product} /><Link className={styles.explore} href="/contact">{product.cta.contactLabel} →</Link></section>}
     </div>
   </article>;
 }
+
 
 

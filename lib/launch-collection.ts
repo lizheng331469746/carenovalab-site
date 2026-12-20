@@ -1,10 +1,14 @@
+import { mbL01 } from "./mb-l01";
+import { mbCollection } from "./mb-collection";
 import type { Product as CatalogProduct } from "./products";
 import type { Product } from "./product-detail/types";
 
-interface CollectionItem { category: string; group: string; product: CatalogProduct; detail: Partial<Product>; keywords: string[]; source: string }
+export interface CollectionItem { category: string; group: string; product: CatalogProduct; detail: Partial<Product>; keywords: string[]; source: string }
 
 /** Supplier-image concepts; confirmed specifications are agreed during sampling. */
 export const launchCollection: CollectionItem[] = [
+  mbL01,
+  ...mbCollection,
   {
     "category": "skincare",
     "group": "Moisturizers & Face Creams",
@@ -699,3 +703,4 @@ export const launchCollection: CollectionItem[] = [
     "source": "https://baiyurbeauty.com/collections/private-label-under-eye-patches"
   }
 ];
+

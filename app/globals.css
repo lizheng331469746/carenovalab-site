@@ -890,10 +890,10 @@ p { color: var(--muted); }
 .form-wide { grid-column: 1 / -1; }
 .form-note { font-size: .78rem; margin: 15px 0 0; }
 
-.faq-list { display: grid; gap: 12px; }
-details { border: 1px solid var(--line); border-radius: 16px; background: var(--white); padding: 20px 22px; }
-summary { font-weight: 780; cursor: pointer; }
-details p { margin: 15px 0 0; }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-list details { border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; padding: 0; }
+.faq-list summary { display: block; font-size: .86rem; font-weight: 650; cursor: pointer; padding: 14px 0; }
+.faq-list details p { margin: 0; padding: 0 0 15px; max-width: 85ch; color: var(--muted); font-size: .82rem; line-height: 1.55; }
 
 .modal-backdrop { position: fixed; inset: 0; background: rgba(18,19,18,.67); z-index: 100; display: grid; place-items: center; padding: 20px; }
 .consultant-modal { width: min(760px, 100%); background: var(--paper); border-radius: 28px; padding: 40px; position: relative; box-shadow: 0 30px 100px rgba(0,0,0,.3); }
@@ -1493,3 +1493,4 @@ details p { margin: 15px 0 0; }
 .insight-simple-references a { color: #70736e; text-decoration: none; overflow-wrap: anywhere; }
 .insight-simple-references a:hover { color: var(--gold-dark); text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 520px) { .insight-product-examples { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; } .insight-product-image { padding: 8px; } .insight-product-example figcaption { padding: 10px; } .insight-product-name { font-size: .8rem; } .insight-product-credit { font-size: .63rem; } }
+

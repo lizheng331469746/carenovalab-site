@@ -17,6 +17,7 @@ export interface Manufacturing {
 }
 export interface Product {
   slug: string; name: string; category: string; subcategory?: string; shortDescription?: string; demo: boolean;
+  template?: 'mb-launch'; formulaFacts?: ProductFact[];
   gallery?: GalleryImage[];
   /** Backward-compatible fallback when gallery is empty. */
   heroImage?: ProductImage;
@@ -25,7 +26,7 @@ export interface Product {
   benefits?: ProductFeature[];
   overview?: { heading?: string; description?: string; attributes?: ProductFact[] };
   overviewImage?: ProductImage;
-  ingredientIntroduction?: string; ingredients?: Ingredient[];
+  fullIngredients?: string; ingredientPresentation?: 'text'; ingredientIntroduction?: string; ingredients?: Ingredient[];
   texture?: { heading?: string; description?: string; attributes?: string[] };
   textureImage?: ProductImage;
   customization?: ProductFeature[];
@@ -33,6 +34,7 @@ export interface Product {
   packagingIntroduction?: string; packagingOptions?: PackagingOption[];
   manufacturing?: Manufacturing; specifications?: ProductFact[];
   faq?: { question: string; answer: string }[];
-  cta?: { heading: string; description: string; inquiryLabel: string; projectLabel: string; contactLabel: string };
+  cta?: { heading: string; description: string; inquiryLabel: string; projectLabel: string; projectAction?: 'inquiry'; contactLabel: string };
   seo: { title: string; description: string; canonicalPath: `/products/${string}`; image?: ProductImage };
 }
+

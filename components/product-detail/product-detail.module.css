@@ -1,8 +1,8 @@
-.page { background: var(--paper); padding-bottom: 80px; overflow-wrap: anywhere; }
+.page { background: #fff; padding-bottom: 80px; overflow-wrap: anywhere; }
 .breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; padding-block: 28px; font-size: .82rem; color: var(--muted); }
 .breadcrumb a:hover, .explore:hover { text-decoration: underline; }
 .hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 52px); align-items: center; padding: 8px 0 48px; }
-.heroCopy h1 { font-size: clamp(2rem, 3.5vw, 3.15rem); min-height: 0; max-width: 18ch; margin-bottom: 14px; }
+.heroCopy h1 { font-size: clamp(1.45rem, 2.45vw, 2.2rem); min-height: 0; max-width: 18ch; margin-bottom: 10px; }
 .lead { font-size: .96rem; margin-bottom: 16px; max-width: 52ch; }
 .benefitTags { display: flex; flex-wrap: wrap; gap: 6px 14px; list-style: none; padding: 0; margin: 0 0 16px; font-size: .75rem; font-weight: 600; color: var(--gold-dark); }
 .benefitTags li + li::before { content: '·'; margin-right: 14px; }
@@ -23,12 +23,25 @@
 .placeholder small { letter-spacing: .02em; color: var(--muted); }
 .monogram { display: grid; place-items: center; width: 98px; height: 98px; border: 1px solid var(--gold); border-radius: 50%; font-size: 1.6rem; letter-spacing: -.09em; font-weight: 400; }
 .media figcaption { color: var(--muted); font-size: .74rem; padding: 12px 4px 0; }
-.section { padding: 46px 0; border-top: 1px solid var(--line); scroll-margin-top: 130px; }
+.section { padding: 32px 0; border-top: 1px solid var(--line); background: #fff; scroll-margin-top: 130px; }
 .sectionHeading { margin-bottom: 24px; }
-.page h2 { font-size: clamp(1.9rem, 3.2vw, 2.8rem); max-width: 26ch; }
+.page h2 { font-size: clamp(1.35rem, 2.15vw, 1.95rem); max-width: 26ch; margin-bottom: .75rem; }
 .page h3 { line-height: 1.25; }
 .cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 .card { padding: 28px; border: 1px solid var(--line); border-radius: 18px; background: var(--white); }
+.benefitCards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.benefitCard { padding: 12px 18px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); }
+.benefitNumber { display: block; color: var(--gold-dark); font-size: .72rem; font-weight: 750; letter-spacing: .08em; margin-bottom: 10px; }
+.benefitCard h3 { font-size: 1.05rem; margin-bottom: 8px; }
+.benefitCard p { margin: 0; font-size: .88rem; line-height: 1.55; }
+.formulaDetails { margin-top: 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--white); padding: 15px 16px 16px; }
+.formulaDetails summary { cursor: pointer; font-size: .9rem; font-weight: 650; }
+.formulaGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 34px; margin-top: 18px; }
+.formulaGrid div { display: flex; flex-direction: column; gap: 4px; }
+.formulaGrid span { color: var(--gold-dark); font-size: .78rem; }
+.formulaGrid strong { font-size: .86rem; font-weight: 600; }
+.inci { margin: 18px 0 0; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: .74rem; line-height: 1.55; }
+.inci b { color: var(--ink); margin-right: 4px; }
 .card p, .packaging p { margin-bottom: 0; font-size: .95rem; }
 .compactCards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .compactCards .card { padding: 24px 20px; }
@@ -55,6 +68,21 @@
 .supportList li + li { margin-top: 14px; }
 .supportList p { font-size: .84rem; }
 .split { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(28px, 6vw, 80px); }
+.textOnlySection { max-width: 900px; }
+.combinedDetail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(32px, 7vw, 92px); align-items: end; }
+.combinedSection { padding: 16px 0 20px; border-top: 0; background: #fff; scroll-margin-top: 130px; }
+.combinedSection > h2 { width: 100%; margin-bottom: 18px; padding-bottom: 10px; border-bottom: 2px solid #f0a0a5; }
+.combinedCopy p { max-width: 70ch; }
+.combinedCopy .editorial { font-size: 1.2rem; margin: 20px 0 10px; }
+.combinedCopy > .editorial:first-child { margin-top: 0; }
+.textureFacts { margin: 8px 0 20px; }
+.textureFacts > div { display: grid; grid-template-columns: 98px 1fr; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.textureFacts dt { font-weight: 500; }
+.textureFacts dd { margin: 0; }
+.combinedImage { max-width: 430px; justify-self: end; text-align: center; }
+.combinedImage .media img { border-radius: 14px; aspect-ratio: 1 / 1; object-fit: cover; }
+.combinedImage > span { display: block; color: var(--muted); font-size: .8rem; margin-top: 6px; }
+.sensoryExperience { margin: 10px 0 0; max-width: none; }
 .split .editorial { font-size: clamp(1.55rem, 2.7vw, 2.2rem); }
 .intro { max-width: 74ch; margin-bottom: 28px; }
 .textureList { list-style: none; padding: 0; }
@@ -66,11 +94,16 @@
 .specifications > div:nth-child(even) { background: var(--paper-2); }
 .specifications dt { font-weight: 650; }
 .specifications dd { margin: 0; color: var(--muted); }
-.faq { border-top: 1px solid var(--line); }
-.faq details { border-bottom: 1px solid var(--line); padding: 22px 0; }
-.faq summary { cursor: pointer; font-weight: 650; padding-right: 15px; }
-.faq p { margin: 16px 0 0; max-width: 85ch; }
+.faq { border-top: 1px solid var(--line); background: #fff; }
+.faq details { border-bottom: 1px solid var(--line); padding: 0; }
+.faq summary { cursor: pointer; font-size: .86rem; font-weight: 650; padding: 14px 0; }
+.faq p { margin: 0; padding: 0 0 15px; max-width: 85ch; color: var(--muted); font-size: .82rem; line-height: 1.55; }
 .cta { background: var(--paper-2); border: 1px solid var(--line); border-radius: 28px; padding: clamp(28px, 6vw, 64px); margin-top: 32px; text-align: center; }
+.ctaCompact { padding: 18px 28px 14px; }
+.ctaCompact h2 { margin-bottom: 8px; }
+.ctaCompact p { margin-bottom: 8px; }
+.ctaCompact .actions { margin-top: 10px; }
+.ctaCompact .explore { margin-top: 10px; }
 .cta h2, .cta p { margin-inline: auto; max-width: 650px; }
 .cta .actions { justify-content: center; }
 .page a:focus-visible, .page button:focus-visible, .page summary:focus-visible { outline: 3px solid var(--gold-dark); outline-offset: 5px; }
@@ -79,10 +112,12 @@
   .hero, .split { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .hero { padding-bottom: 42px; }
   .heroCopy h1 { max-width: none; }
-  .cards, .compactCards, .manufacturingGrid { grid-template-columns: minmax(0, 1fr); }
+  .cards, .compactCards, .manufacturingGrid, .benefitCards, .formulaGrid, .combinedDetail { grid-template-columns: minmax(0, 1fr); }
+  .combinedImage { justify-self: start; max-width: 100%; }
   .section { padding-block: 42px; }
   .specifications > div { grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 18px; }
   .actions > * { width: 100%; }
   .cta { border-radius: 20px; }
   .page { padding-bottom: 90px; }
 }
+

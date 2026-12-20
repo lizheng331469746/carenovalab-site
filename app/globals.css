@@ -1131,8 +1131,8 @@ p { color: var(--muted); }
 .refined-product-card { background: var(--white); border-radius: 16px; overflow: hidden; border: 1px solid rgba(36,38,37,.08); transition: transform .3s ease, box-shadow .3s ease; display: flex; flex-direction: column; }
 .refined-product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(0,0,0,.08); }
 
-.refined-card-art { width: 100%; height: 180px; background: var(--paper-2); overflow: hidden; display: block; }
-.refined-card-art img { width: 100%; height: 100%; object-fit: cover; }
+.refined-card-art { width: 100%; height: auto; aspect-ratio: 1 / 1; flex-shrink: 0; padding: 8px; background: var(--white); overflow: hidden; display: block; }
+.refined-card-art img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .refined-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
 .placeholder-char { width: 56px; height: 56px; border-radius: 50%; background: rgba(36,38,37,.05); color: rgba(36,38,37,.2); display: grid; place-items: center; font-size: 1.2rem; font-weight: 800; border: 1px solid rgba(36,38,37,.05); }
 

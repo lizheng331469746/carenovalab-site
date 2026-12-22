@@ -14,3 +14,9 @@ export const cleansingProducts: Product[] = [
   make('Exfoliating Cleanser', 'exfoliating-cleanser', 'An exfoliating gel cleanser development concept combining AHA, BHA and PHA with a mild foaming base.', 'A smooth gel lathers lightly and rinses clean, with no scrub particles direction.', '1,000 pcs起', '236 / 473 ml（对标规格，定制待确认）')
 ];
 export const makeupRemoverProducts: Product[] = [];
+
+// Keep the first three catalog cards on the existing, already-published asset names.
+// The uploaded detail images remain available on each product page.
+cleansingProducts[0].image = image('01-amino-acid-cleanser');
+cleansingProducts[1].image = image('09-aqua-foam-cleanser');
+cleansingProducts[2].image = image('07-rich-cleansing-cream');

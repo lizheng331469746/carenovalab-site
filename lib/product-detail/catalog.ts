@@ -29,7 +29,7 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
   const path = catalogProductPath(category, group, item);
   const details = item.details;
   const facts: Procurement = {
-    moq: item.moq || 'Based on formula & packaging', size: 'Custom options available',
+    moq: item.moq || 'Based on formula & packaging', size: details?.size || 'Custom options available',
     sample: 'Availability to be confirmed', formula: 'Customizable',
     fragrance: 'Custom options subject to formula review', packaging: details?.packaging || 'Custom options available',
     branding: 'Logo, artwork, printing and label customization',
@@ -69,7 +69,7 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
       name: 'Formula Direction', description: details.ingredientDirection, status: 'proposed',
       image: { alt: `${item.name} formulation direction` }
     }] : undefined,
-    texture: details?.texture ? { heading: 'Texture & Experience', description: details.texture } : undefined,
+    texture: details?.texture ? { heading: 'Texture & Experience', description: details.sensoryExperience || details.texture, attributes: [details.texture] } : undefined,
     textureImage: details?.texture ? { alt: `${item.name} sensory texture` } : undefined,
     customizationIntro: {
       heading: 'Make this product your own.',

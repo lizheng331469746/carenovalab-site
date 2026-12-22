@@ -16,6 +16,11 @@ export type Product = {
     packaging: string;
     ingredientDirection: string;
     customization: string[];
+    size?: string;
+    sensoryExperience?: string;
+    keyIngredients?: string;
+    seoTitle?: string;
+    metaDescription?: string;
   };
 };
 

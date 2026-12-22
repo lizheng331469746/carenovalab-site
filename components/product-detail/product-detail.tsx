@@ -59,7 +59,7 @@ function OverviewAndTexture({ product }: { product: Product }) {
       return [label.trim(), value.join(':').trim() || item];
     });
   const sensoryText = product.slug === 'pdrn-glutathione-capsule-foam-cleanser'
-    ? 'The rich, smooth cream spreads comfortably across damp skin, while visible pink microcapsules add a distinctive visual element to the cleansing ritual. When mixed with water, the creamy formula transforms into fine, delicate microfoam that gently removes daily impurities. After rinsing, the skin feels clean, soft and moisturized.'
+    ? (texture?.description || '')
     : texture?.description || overview?.description || '';
   return <section id="product-overview" aria-labelledby="product-overview-title" className={styles.combinedSection}>
     <span className="eyebrow">Product Overview · Texture &amp; Experience</span>
@@ -71,7 +71,7 @@ function OverviewAndTexture({ product }: { product: Product }) {
       </div>
       <div className={styles.combinedImage}>{product.textureImage?.src && <ProductMedia image={product.textureImage} />}</div>
     </div>
-    <p className={styles.sensoryExperience}><strong>Sensory Experience:</strong> The rich, smooth cream spreads comfortably across damp skin, while visible pink microcapsules add a distinctive visual element to the cleansing ritual. When mixed with water, the creamy formula transforms into fine, delicate microfoam that gently removes daily impurities. After rinsing, the skin feels clean, soft and moisturized.</p>
+    <p className={styles.sensoryExperience}><strong>Sensory Experience:</strong> {sensoryText}</p>
   </section>;
 }
 export function ProductActions({ product }: { product: Product }) {
@@ -123,7 +123,7 @@ export function ManufacturingSupport({ data }: { data: Manufacturing }) {
 }
 export function ProductDetail({ product: input }: { product: Product }) {
   const product = displayProduct(input);
-  const isMbLaunchProduct = product.template === 'mb-launch' || product.slug === 'pdrn-glutathione-capsule-foam-cleanser';
+  const isMbLaunchProduct = product.template === 'mb-launch' || product.slug === 'pdrn-glutathione-capsule-foam-cleanser' || product.subcategory === 'Cleansers';
   const faq = (product.faq ?? []).filter(item => item.question.trim() && item.answer.trim());
   const overview = product.overview;
   const texture = product.texture;

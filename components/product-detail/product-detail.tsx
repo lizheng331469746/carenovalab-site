@@ -123,7 +123,7 @@ export function ManufacturingSupport({ data }: { data: Manufacturing }) {
 }
 export function ProductDetail({ product: input }: { product: Product }) {
   const product = displayProduct(input);
-  const isMbLaunchProduct = product.template === 'mb-launch' || product.slug === 'pdrn-glutathione-capsule-foam-cleanser' || product.subcategory === 'Cleansers';
+  const isMbLaunchProduct = product.template === 'mb-launch' || product.slug === 'pdrn-glutathione-capsule-foam-cleanser' || product.subcategory === 'Cleansers' || product.subcategory === 'Facial Cleansers';
   const faq = (product.faq ?? []).filter(item => item.question.trim() && item.answer.trim());
   const overview = product.overview;
   const texture = product.texture;

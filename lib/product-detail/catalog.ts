@@ -46,10 +46,7 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
     demo: false, shortDescription: item.description, heroImage: image,
     gallery: [
       { ...image, type: 'hero' },
-      { type: 'detail', alt: `${item.name} product detail` },
-      { type: 'texture', alt: `${item.name} texture` },
-      { type: 'ingredient', alt: `${item.name} ingredient direction` },
-      { type: 'lifestyle', alt: `${item.name} lifestyle and packaging` }
+      ...(item.image?.includes('/cleansing/') ? [{ type: 'detail' as const, src: `/images/products/cleansing/${catalogSlug(item.name)}-02-detail.webp` as `${string}.webp`, alt: `${item.name} product detail` }] : [])
     ],
     benefitTags: item.tags?.slice(0, 3),
     quickInfo: [

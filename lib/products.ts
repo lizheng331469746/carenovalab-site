@@ -46,9 +46,7 @@ const rawProductCategories: ProductCategory[] = [
       { 
         name: 'Facial Cleansers', 
         products: [
-          ...cleansingProducts,
-          { name: 'Gel Cleanser', description: 'Lightweight, refreshing gel texture suitable for all skin types, especially oily and combination skin.' },
-          { name: 'Exfoliating Cleanser', description: 'Dual-action formula with gentle acids or beads to resurface skin texture and brighten tone.' }
+          ...cleansingProducts
         ] 
       },
       { name: 'Makeup Removers', products: makeupRemoverProducts },

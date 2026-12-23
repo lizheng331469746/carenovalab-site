@@ -1,5 +1,4 @@
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { aminoAcidCleanser } from './amino-acid-cleanser';
 import { launchCollection } from '@/lib/launch-collection';
 import { productCategories, type Product as CatalogProduct, type ProductCategory, type ProductGroup } from '@/lib/products';
 import { asset } from '@/lib/assets';
@@ -17,13 +16,6 @@ export const catalogDetailOverrides: Record<string, Partial<Product>> = Object.f
   launchCollection.map(item => [item.detail.seo!.canonicalPath, item.detail])
 );
 
-const aminoCleanserGallery: NonNullable<Product['gallery']> = [
-  { type: 'hero', src: '/images/products/cleansing/carenova-lab-gentle-amino-acid-facial-cleanser-hero-benefits.webp', alt: 'CareNova Lab gentle amino acid facial cleanser — product and cleansing benefits' },
-  { type: 'ingredient', src: '/images/products/cleansing/carenova-lab-gentle-amino-acid-facial-cleanser-key-ingredients.webp', alt: 'Amino acid facial cleanser proposed ingredient directions and formulation concept' },
-  { type: 'texture', src: '/images/products/cleansing/carenova-lab-gentle-amino-acid-facial-cleanser-texture-usage.webp', alt: 'Amino acid facial cleanser cream texture, soft foam and facial cleansing application' },
-  { type: 'detail', src: '/images/products/cleansing/carenova-lab-gentle-amino-acid-facial-cleanser-packaging-options.webp', alt: 'Private label amino acid facial cleanser packaging and customization options' },
-  { type: 'lifestyle', src: '/images/products/cleansing/carenova-lab-gentle-amino-acid-facial-cleanser-oem-odm-cooperation-models.webp', alt: 'Amino acid facial cleanser OEM ODM cooperation and private label development models' }
-];
 
 export function toMasterProduct(category: ProductCategory, group: ProductGroup, item: CatalogProduct): Product {
   const path = catalogProductPath(category, group, item);
@@ -115,12 +107,8 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
       canonicalPath: path, image
     }
   };
-  const merged = { ...product, ...catalogDetailOverrides[path] };
-  if (path !== '/products/skincare/facial-cleansers/amino-acid-cleanser') return merged;
-  // Keep the currently published gallery until all new local assets are present.
-  if (!aminoCleanserGallery.every(photo => photo.src && existsSync(join(process.cwd(), 'public', photo.src.slice(1))))) return merged;
-  const heroImage = aminoCleanserGallery[0];
-  return { ...merged, heroImage, gallery: aminoCleanserGallery, seo: { ...merged.seo, image: heroImage } };
+  if (path === aminoAcidCleanser.seo.canonicalPath) return aminoAcidCleanser;
+  return { ...product, ...catalogDetailOverrides[path] };
 }
 
 export function getCatalogDetail(categorySlug: string, groupSlug: string, productSlug: string): Product | undefined {

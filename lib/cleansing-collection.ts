@@ -15,8 +15,9 @@ export const cleansingProducts: Product[] = [
 ];
 export const makeupRemoverProducts: Product[] = [];
 
-// Keep the first three catalog cards on the existing, already-published asset names.
+// Keep the remaining catalog cards on their existing, already-published asset names.
 // The uploaded detail images remain available on each product page.
-cleansingProducts[0].image = image('01-amino-acid-cleanser');
+cleansingProducts[0].image = image('amino-acid-cleanser-01-main');
+cleansingProducts[0].moq = '100 pcs; final MOQ confirmed by project';
 cleansingProducts[1].image = image('09-aqua-foam-cleanser');
 cleansingProducts[2].image = image('07-rich-cleansing-cream');

@@ -11,7 +11,7 @@ import { launchCollection } from '@/lib/launch-collection';
 import { productCategories, type Product as CatalogProduct, type ProductCategory, type ProductGroup } from '@/lib/products';
 import { asset } from '@/lib/assets';
 import type { Product, ProductImage } from './types';
-import { productSlug } from '@/lib/product-paths';
+import { normalizeSkincarePath, productSlug } from '@/lib/product-paths';
 import { createProcurementFaq, type Procurement } from './content';
 
 export const catalogSlug = productSlug;
@@ -21,7 +21,7 @@ export function catalogProductPath(category: ProductCategory, group: ProductGrou
 
 /** Add richer SKU data here without creating another page layout or changing URLs. */
 export const catalogDetailOverrides: Record<string, Partial<Product>> = Object.fromEntries(
-  launchCollection.map(item => [item.detail.seo!.canonicalPath, item.detail])
+  launchCollection.map(item => [normalizeSkincarePath(item.detail.seo!.canonicalPath), item.detail])
 );
 
 
@@ -126,7 +126,8 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
   if (path === goldenPearlCleanser.seo.canonicalPath) return goldenPearlCleanser;
   if (path === aminoAcidCleansingNectar.seo.canonicalPath) return aminoAcidCleansingNectar;
   if (path === goldenSilkCleanser.seo.canonicalPath) return goldenSilkCleanser;
-  return { ...product, ...catalogDetailOverrides[path] };
+  const override = catalogDetailOverrides[path];
+  return { ...product, ...override, subcategory: group.name, seo: { ...product.seo, ...override?.seo, canonicalPath: path } };
 }
 
 export function getCatalogDetail(categorySlug: string, groupSlug: string, productSlug: string): Product | undefined {
@@ -135,4 +136,3 @@ export function getCatalogDetail(categorySlug: string, groupSlug: string, produc
   const product = group?.products.find(item => catalogSlug(item.name) === productSlug);
   return category && group && product ? toMasterProduct(category, group, product) : undefined;
 }
-

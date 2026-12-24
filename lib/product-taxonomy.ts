@@ -5,7 +5,7 @@ export type ProductTaxonomyCategory = {
 };
 
 export const productTaxonomy: ProductTaxonomyCategory[] = [
-  { slug: 'skincare', label: 'SKINCARE', groups: ['Facial Cleansers', 'Makeup Removers', 'Toners & Facial Mists', 'Toner & Treatment Pads', 'Active Serums', 'Ampoules & Boosters', 'Freeze-Dried Skincare', 'Moisturizers & Face Creams', 'Face Masks & Hydrogel Masks', 'Facial Treatment Oils', 'Eye & Lip Treatments'] },
+  { slug: 'skincare', label: 'SKINCARE', groups: ['Facial Cleansers', 'Makeup Removers', 'Toners & Facial Mists', 'Serums & Treatments', 'Moisturizers & Creams', 'Face Masks', 'Eye & Lip Care', 'Freeze-Dried Skincare'] },
   { slug: 'makeup', label: 'MAKEUP', groups: ['Cushion & Base Makeup', 'Lip Makeup & Lip Oils', 'Eye & Brow Makeup', 'Cheek & Contour Makeup', 'Makeup Primers & Setting', 'Multi-Use Makeup Sticks', 'Private Label Makeup Sets'] },
   { slug: 'sun-care', label: 'SUN CARE', groups: ['SPF Creams & Lotions', 'SPF Gels & Serums', 'SPF Sprays & Mists', 'Sunscreen Sticks & Cushions', 'Tinted & Hybrid Sunscreens', 'After-Sun & Cooling Care'] },
   { slug: 'body-care', label: 'BODY CARE', groups: ['Body Wash & Shower Oils', 'Body Lotions & Butters', 'Body Scrubs & Exfoliators', 'Body Serums & Targeted Care', 'Body Mists & Moisturizing Sprays', 'Deodorants & Antiperspirants', 'Massage & Spa Oils'] },

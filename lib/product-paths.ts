@@ -23,3 +23,15 @@ export function productPath(categorySlug: string, groupName: string, productName
   return `/products/${categorySlug}/${productSlug(groupName)}/${productSlug(productName)}`;
 }
 
+export function normalizeSkincarePath(path: string): string {
+  const groups: Record<string, string> = {
+    'toner-treatment-pads': 'toners-facial-mists',
+    'active-serums': 'serums-treatments',
+    'ampoules-boosters': 'serums-treatments',
+    'facial-treatment-oils': 'serums-treatments',
+    'moisturizers-face-creams': 'moisturizers-creams',
+    'face-masks-hydrogel-masks': 'face-masks',
+    'eye-lip-treatments': 'eye-lip-care',
+  };
+  return path.replace(/^\/products\/skincare\/([^/]+)(?=\/|$)/, (match, group: string) => groups[group] ? `/products/skincare/${groups[group]}` : match);
+}

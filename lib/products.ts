@@ -476,6 +476,11 @@ const rawProductCategories: ProductCategory[] = [
 ];
 
 const taxonomyGroupSources: Record<string, string[]> = {
+  'skincare:Toners & Facial Mists': ['Toners & Facial Mists', 'Toner & Treatment Pads'],
+  'skincare:Serums & Treatments': ['Active Serums', 'Ampoules & Boosters', 'Facial Treatment Oils'],
+  'skincare:Moisturizers & Creams': ['Moisturizers & Face Creams'],
+  'skincare:Face Masks': ['Face Masks & Hydrogel Masks'],
+  'skincare:Eye & Lip Care': ['Eye & Lip Treatments'],
   'makeup:Cushion & Base Makeup': ['Face & Cheek'],
   'makeup:Lip Makeup & Lip Oils': ['Lips'],
   'makeup:Eye & Brow Makeup': ['Eyes & Brows'],
@@ -516,9 +521,9 @@ export const productCategories: ProductCategory[] = rawProductCategories.map((ca
       const existingProducts = sourceNames.flatMap(
         (sourceName) => category.groups.find((group) => group.name === sourceName)?.products ?? []
       );
-      const collectionProducts = launchCollection.filter(item => item.category === category.slug && item.group === name).map(item => item.product);
+      const collectionProducts = launchCollection.filter(item => item.category === category.slug && sourceNames.includes(item.group)).map(item => item.product);
       // Keep sheet-backed cleanser cards instead of overwriting them with seed placeholders.
-      const seedProducts = getSeedProducts(name).filter(product => !(
+      const seedProducts = sourceNames.flatMap(getSeedProducts).filter(product => !(
         category.slug === 'skincare' && name === 'Facial Cleansers' &&
         existingProducts.some(item => item.name === product.name)
       ));
@@ -536,5 +541,4 @@ export const productCategories: ProductCategory[] = rawProductCategories.map((ca
 export function getCategory(slug: string) {
   return productCategories.find((item) => item.slug === slug);
 }
-
 

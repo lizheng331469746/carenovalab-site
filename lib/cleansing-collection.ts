@@ -19,5 +19,9 @@ export const makeupRemoverProducts: Product[] = [];
 // The uploaded detail images remain available on each product page.
 cleansingProducts[0].image = image('amino-acid-cleanser-01-main');
 cleansingProducts[0].moq = '100 pcs; final MOQ confirmed by project';
-cleansingProducts[1].image = image('09-aqua-foam-cleanser');
-cleansingProducts[2].image = image('07-rich-cleansing-cream');
+cleansingProducts[1].image = image('foaming-cleanser-01-main');
+cleansingProducts[1].moq = '100 pcs; final MOQ confirmed by project';
+cleansingProducts[2].image = image('cream-cleanser-01-main');
+cleansingProducts[2].moq = '100 pcs; final MOQ confirmed by project';
+cleansingProducts[3].image = image('ginseng-cream-cleanser-01-main');
+cleansingProducts[3].moq = '100 pcs; final MOQ confirmed by project';

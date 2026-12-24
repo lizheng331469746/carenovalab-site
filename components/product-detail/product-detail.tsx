@@ -6,6 +6,7 @@ import { faqJsonLd } from '@/lib/product-detail/seo';
 import { ProductMedia } from './product-media';
 import { ProductGallery } from './product-gallery';
 import { hasSectionData, displayProduct, visibleFacts } from '@/lib/product-detail/visibility';
+import { categoryPath, groupPath } from '@/lib/product-paths';
 export { ProductMedia } from './product-media';
 import styles from './product-detail.module.css';
 
@@ -131,7 +132,7 @@ export function ProductDetail({ product: input }: { product: Product }) {
   return <article className={styles.page}>
     {faq.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd({ ...product, faq }) }} />}
     <div className="container">
-      <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/products">Products</Link><span>/</span><span aria-current="page">{product.name}</span></nav>
+        <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/products">Products</Link><span>/</span><Link href={categoryPath(product.category.toLowerCase())}>{product.category}</Link>{product.subcategory && <><span>/</span><Link href={groupPath(product.category.toLowerCase(), product.subcategory)}>{product.subcategory}</Link></>}<span>/</span><span aria-current="page">{product.name}</span></nav>
       <section className={textOnlyHero ? `${styles.hero} ${styles.heroWithoutImages}` : styles.hero} aria-labelledby="product-title">
         {!textOnlyHero && <ProductGallery key={product.slug} product={product} />}
         <div className={styles.heroCopy}>
@@ -178,7 +179,6 @@ export function ProductDetail({ product: input }: { product: Product }) {
     </div>
   </article>;
 }
-
 
 
 

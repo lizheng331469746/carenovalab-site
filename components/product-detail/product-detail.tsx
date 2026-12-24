@@ -63,7 +63,7 @@ function OverviewAndTexture({ product }: { product: Product }) {
     : texture?.description || overview?.description || '';
   return <section id="product-overview" aria-labelledby="product-overview-title" className={styles.combinedSection}>
     <span className="eyebrow">Product Overview · Texture &amp; Experience</span>
-    <h2 id="product-overview-title" style={product.slug === 'amino-acid-cleanser' ? { borderBottomColor: 'var(--gold-dark)' } : undefined}>Product Overview &amp; Texture</h2>
+    <h2 id="product-overview-title">Product Overview &amp; Texture</h2>
     <div className={styles.combinedDetail}>
       <div className={styles.combinedCopy}><h3 className={styles.editorial}>{overview?.heading}</h3><p>{overview?.description}</p>
         <h3 className={styles.editorial}>Texture &amp; Experience</h3>

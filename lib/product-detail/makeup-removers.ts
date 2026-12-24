@@ -433,13 +433,13 @@ export const makeupRemoverDetails: Product[] = [
   },
   {
     "slug": "cleansing-balm",
-    "name": "Private Label Cleansing Balm",
+    "name": "Private Label Heartleaf & Cherry Blossom Twist-Up Cleansing Balm",
     "category": "Skincare",
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
     "gallery": [],
-    "shortDescription": "A scoopable cleansing balm concept designed to melt into a smooth oil during massage and emulsify for easy removal of makeup and sunscreen. Final formula and performance are subject to sample confirmation.",
+    "shortDescription": "An oil-based twist-up cleansing balm designed for convenient makeup removal without a separate spatula. The soft balm melts into oil during massage and emulsifies with water to lift away makeup, sunscreen and daily buildup. Heartleaf and cherry blossom extracts complement nourishing botanical oils for a comfortable cleansing experience. Formula, texture and twist-up packaging can be customized for private label skincare collections.",
     "benefitTags": [
       "Private Label",
       "OEM / ODM",
@@ -452,7 +452,7 @@ export const makeupRemoverDetails: Product[] = [
       },
       {
         "label": "Capacity",
-        "value": "Capacity to be confirmed"
+        "value": "50 mL (customizable)"
       },
       {
         "label": "MOQ",
@@ -465,30 +465,30 @@ export const makeupRemoverDetails: Product[] = [
     ],
     "benefits": [
       {
-        "title": "Sherbet-like balm",
-        "description": "A soft, scoopable balm melts into a silky oil under the fingertips and becomes a light milky emulsion with water."
+        "title": "Twist-to-Dispense",
+        "description": "Twist-to-dispense design for convenient use."
       },
       {
-        "title": "melts into oil on massage",
-        "description": "A soft, scoopable balm melts into a silky oil under the fingertips and becomes a light milky emulsion with water."
+        "title": "Makeup & Sunscreen Removal",
+        "description": "dissolves makeup, sunscreen and excess oil."
       },
       {
-        "title": "emulsifies with water",
-        "description": "A soft, scoopable balm melts into a silky oil under the fingertips and becomes a light milky emulsion with water."
+        "title": "Water-Activated Emulsification",
+        "description": "emulsifies with water for easy rinsing."
       }
     ],
     "formulaFacts": [
       {
         "label": "Product form",
-        "value": "Soft, scoopable balm"
+        "value": "Twist-up oil-based cleansing balm"
       },
       {
         "label": "Key ingredients",
-        "value": "Ethylhexyl Palmitate; Cetyl Ethylhexanoate; PEG-20 Glyceryl Triisostearate; Synthetic Wax"
+        "value": "Houttuynia Cordata Extract; Prunus Serrulata Flower Extract; Oryza Sativa (Rice) Bran Oil; Calophyllum Inophyllum Seed Oil; Simmondsia Chinensis (Jojoba) Seed Oil; Squalane; Tocopherol"
       },
       {
-        "label": "Reference capacity",
-        "value": "Capacity to be confirmed"
+        "label": "Reference format",
+        "value": "50 mL (customizable)"
       },
       {
         "label": "Formula status",
@@ -499,69 +499,67 @@ export const makeupRemoverDetails: Product[] = [
         "value": "ISO 22716, GMPC, MSDS Available, COA Available, FDA Registered Factory"
       }
     ],
-    "fullIngredients": "Ethylhexyl Palmitate, Cetyl Ethylhexanoate, PEG-20 Glyceryl Triisostearate, PEG-10 Isostearate, Synthetic Wax, Onsen-Sui, Phenoxyethanol, Butylene Glycol, Lithospermum Erythrorhizon Root Extract, Tocopheryl Acetate, Parfum/Fragrance, Ethylhexylglycerin, Aqua/Water/Eau, 1,2-Hexanediol, Bambusa Vulgaris Leaf/Stem Extract, Aspalathus Linearis Extract, Angelica Archangelica Root Extract, Malpighia Glabra (Acerola) Fruit Extract, Polydiethyleneglycol Adipate/IPDI Copolymer, Acrylates/Ammonium Methacrylate Copolymer, Acrylates/Methoxy PEG-15 Methacrylate Copolymer",
+    "fullIngredients": "Cetyl Ethylhexanoate, Ethylhexyl Palmitate, Polyglyceryl-6 Dicaprate, Synthetic Wax, Polyglyceryl-10 Dioleate, Butylene Glycol, Sorbitan Sesquioleate, Eclipta Prostrata Extract, Coccinia Indica Fruit Extract, Tocopherol, Water, Oryza Sativa (Rice) Bran Oil, Calophyllum Inophyllum Seed Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Squalane, Houttuynia Cordata Extract, Prunus Serrulata Flower Extract, Glycerin, 1,2-Hexanediol, Ethylhexylglycerin",
     "overview": {
-      "heading": "Cleansing Balm",
-      "description": "A scoopable cleansing balm concept designed to melt into a smooth oil during massage and emulsify for easy removal of makeup and sunscreen. Final formula and performance are subject to sample confirmation."
+      "heading": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm",
+      "description": "An oil-based twist-up cleansing balm designed for convenient makeup removal without a separate spatula. The soft balm melts into oil during massage and emulsifies with water to lift away makeup, sunscreen and daily buildup. Heartleaf and cherry blossom extracts complement nourishing botanical oils for a comfortable cleansing experience. Formula, texture and twist-up packaging can be customized for private label skincare collections."
     },
     "texture": {
       "heading": "Texture & Experience",
-      "description": "A soft, scoopable balm melts into a silky oil under the fingertips and becomes a light milky emulsion with water.",
+      "description": "The twist-up dispenser releases a soft, solid balm that glides across dry skin and melts into a silky oil during massage. With a splash of water, the oil transforms into a light milky emulsion that rinses away easily, leaving skin feeling soft, refreshed and comfortable.",
       "attributes": [
-        "Texture: Soft, scoopable balm",
-        "Experience: A soft, scoopable balm melts into a silky oil under the fingertips and becomes a light milky emulsion with water."
+        "Texture: Soft, solid oil-based balm",
+        "Dispensing: Twist-up format",
+        "Massage: Melts into silky oil",
+        "Rinse: Light milky emulsion with water"
       ]
     },
     "customizationIntro": {
-      "heading": "Develop your own cleansing balm.",
-      "description": "Custom formula, texture, color, fragrance, capacity, packaging and label; MOQ and lead time confirmed per project. Sample development: 3–7 working days (estimate; subject to confirmation). Production: 7–30 days after formula and packaging approval (estimate)."
+      "heading": "Develop your own heartleaf & cherry blossom twist-up cleansing balm.",
+      "description": "Custom formula, balm hardness, texture, color, fragrance, capacity, twist-up dispenser packaging, label and carton design; MOQ and lead time confirmed per project. Sample development: 3–7 working days (estimate; subject to confirmation). Production: 7–30 days after formula and packaging approval (estimate)."
     },
     "customization": [
       {
-        "title": "Formula",
-        "description": "Custom formula and texture for your target market."
+        "title": "Formula & Texture",
+        "description": "Custom formula, balm hardness, texture, color and fragrance."
       },
       {
-        "title": "Color & Fragrance",
-        "description": "Customize color and fragrance, subject to sample confirmation."
-      },
-      {
-        "title": "Packaging",
-        "description": "Capacity, packaging and decoration options confirmed per project."
+        "title": "Twist-Up Packaging",
+        "description": "Custom capacity and twist-up dispensing packaging."
       },
       {
         "title": "Branding",
-        "description": "Logo, artwork and label customization."
+        "description": "Custom label, artwork and carton design."
       }
     ],
     "faq": [
       {
-        "question": "Can I customize the formula and packaging?",
-        "answer": "Custom formula, texture, color, fragrance, capacity, packaging and label; MOQ and lead time confirmed per project."
+        "question": "What can I customize?",
+        "answer": "Custom formula, balm hardness, texture, color, fragrance, capacity, twist-up dispenser packaging, label and carton design; MOQ and lead time confirmed per project."
       },
       {
-        "question": "What does this product feel like?",
-        "answer": "A soft, scoopable balm melts into a silky oil under the fingertips and becomes a light milky emulsion with water."
+        "question": "What does the product feel like?",
+        "answer": "The twist-up dispenser releases a soft, solid balm that glides across dry skin and melts into a silky oil during massage. With a splash of water, the oil transforms into a light milky emulsion that rinses away easily, leaving skin feeling soft, refreshed and comfortable."
       },
       {
-        "question": "What is the reference capacity?",
-        "answer": "Capacity to be confirmed"
+        "question": "What is the reference format?",
+        "answer": "50 mL (customizable)"
       },
       {
-        "question": "What are the MOQ and sample lead time?",
-        "answer": "MOQ: 100 pcs, with final MOQ confirmed per project. Sample development: 3–7 working days (estimate; subject to confirmation)."
+        "question": "What is the MOQ?",
+        "answer": "100 pcs; final MOQ confirmed per project"
+      },
+      {
+        "question": "What is the sample development lead time?",
+        "answer": "3–7 working days (estimate; subject to confirmation)"
       },
       {
         "question": "What is the production lead time?",
         "answer": "7–30 days after formula and packaging approval (estimate)"
-      },
-      {
-        "question": "Is the ingredient list the final production formula?",
-        "answer": "The ingredient list is a reference development direction. Final formula and performance are subject to sample confirmation."
       }
     ],
     "cta": {
-      "heading": "Develop Your Own Cleansing Balm",
+      "heading": "Develop Your Own Heartleaf & Cherry Blossom Twist-Up Cleansing Balm",
       "description": "Share your target market, quantity and packaging preferences with CareNova Lab.",
       "inquiryLabel": "Request a Sample",
       "projectLabel": "Get a Quote",
@@ -569,8 +567,8 @@ export const makeupRemoverDetails: Product[] = [
       "contactLabel": "Contact Our Team"
     },
     "seo": {
-      "title": "Cleansing Balm OEM & ODM | CareNova Lab",
-      "description": "Develop a custom cleansing balm with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
+      "title": "Twist-Up Cleansing Balm OEM & ODM | CareNova Lab",
+      "description": "Develop a private label twist-up cleansing balm with heartleaf, cherry blossom and botanical oils. Customize formula, texture and dispensing packaging with CareNova Lab.",
       "canonicalPath": "/products/skincare/makeup-removers/cleansing-balm"
     }
   },
@@ -719,13 +717,13 @@ export const makeupRemoverDetails: Product[] = [
   },
   {
     "slug": "micellar-makeup-remover",
-    "name": "Private Label Micellar Makeup Remover",
+    "name": "Private Label Rose Water Micellar Makeup Remover Wipes",
     "category": "Skincare",
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
     "gallery": [],
-    "shortDescription": "A micellar makeup remover concept with a light water-based texture for daily makeup. Apply with a cotton pad. Waterproof makeup removal requires separate testing. Final formula and performance are subject to sample confirmation.",
+    "shortDescription": "Pre-moistened facial cleansing wipes infused with a lightweight rose-inspired micellar cleansing solution. Designed to gently lift daily makeup, excess oil and impurities while leaving skin feeling fresh and comfortable. The ready-to-use format is ideal for travel, everyday cleansing and on-the-go skincare. Customize the cleansing solution, wipe substrate and packaging for your private label collection.",
     "benefitTags": [
       "Private Label",
       "OEM / ODM",
@@ -737,44 +735,44 @@ export const makeupRemoverDetails: Product[] = [
         "value": "MR-06"
       },
       {
-        "label": "Capacity",
-        "value": "Capacity to be confirmed"
+        "label": "Pack Format",
+        "value": "30 wipes per pack (approx. 17.5 × 18.7 cm per wipe; customizable)"
       },
       {
         "label": "MOQ",
-        "value": "100 pcs; final MOQ confirmed per project"
+        "value": "Confirmed by wipe substrate and packaging specifications (packs)"
       },
       {
         "label": "Sample Development",
-        "value": "3–7 working days (estimate; subject to confirmation)"
+        "value": "Confirmed after formula and wipe substrate selection"
       }
     ],
     "benefits": [
       {
-        "title": "Light water-based makeup remover",
-        "description": "A clear, lightweight liquid saturates a cotton pad easily and removes daily makeup with gentle wiping."
+        "title": "Ready-to-Use Wipes",
+        "description": "Convenient 3-in-1 makeup removal, cleansing and hydration."
       },
       {
-        "title": "cotton-pad application",
-        "description": "A clear, lightweight liquid saturates a cotton pad easily and removes daily makeup with gentle wiping."
+        "title": "Daily Makeup Removal",
+        "description": "gently lifts daily makeup, oil and impurities."
       },
       {
-        "title": "suitable for everyday non-waterproof makeup",
-        "description": "A clear, lightweight liquid saturates a cotton pad easily and removes daily makeup with gentle wiping."
+        "title": "Soft Pre-Moistened Format",
+        "description": "soft pre-moistened wipes."
       }
     ],
     "formulaFacts": [
       {
         "label": "Product form",
-        "value": "Clear, lightweight liquid"
+        "value": "Pre-moistened micellar cleansing wipes"
       },
       {
         "label": "Key ingredients",
-        "value": "Glycerin; Poloxamer 188; Vitis Vinifera Fruit Water; Heptyl Glucoside; Chamomilla Recutita Flower Extract"
+        "value": "Pentylene Glycol; Rosa Centifolia Flower Extract; Sorbitan Oleate Decylglucoside Crosspolymer; Glycerin"
       },
       {
-        "label": "Reference capacity",
-        "value": "Capacity to be confirmed"
+        "label": "Reference format",
+        "value": "30 wipes per pack (approx. 17.5 × 18.7 cm per wipe; customizable)"
       },
       {
         "label": "Formula status",
@@ -785,69 +783,71 @@ export const makeupRemoverDetails: Product[] = [
         "value": "ISO 22716, GMPC, MSDS Available, COA Available, FDA Registered Factory"
       }
     ],
-    "fullIngredients": "Aqua/Water/Eau, Glycerin, Poloxamer 188, Vitis Vinifera (Grape) Fruit Water, Heptyl Glucoside, Capryl/Capramidopropyl Betaine, Sodium Levulinate, Sodium Anisate, Sodium Chloride, Chamomilla Recutita (Matricaria) Flower Extract, Citric Acid, Vitis Vinifera (Grape) Juice, Sodium Benzoate, Potassium Sorbate, Parfum/Fragrance",
+    "fullIngredients": "Water, Pentylene Glycol, Rosa Centifolia Flower Extract, Sorbitan Oleate Decylglucoside Crosspolymer, Glycerin, Lactic Acid, Sodium Benzoate, Potassium Sorbate, Fragrance, Geraniol",
     "overview": {
-      "heading": "Micellar Makeup Remover",
-      "description": "A micellar makeup remover concept with a light water-based texture for daily makeup. Apply with a cotton pad. Waterproof makeup removal requires separate testing. Final formula and performance are subject to sample confirmation."
+      "heading": "Rose Water Micellar Makeup Remover Wipes",
+      "description": "Pre-moistened facial cleansing wipes infused with a lightweight rose-inspired micellar cleansing solution. Designed to gently lift daily makeup, excess oil and impurities while leaving skin feeling fresh and comfortable. The ready-to-use format is ideal for travel, everyday cleansing and on-the-go skincare. Customize the cleansing solution, wipe substrate and packaging for your private label collection."
     },
     "texture": {
       "heading": "Texture & Experience",
-      "description": "A clear, lightweight liquid saturates a cotton pad easily and removes daily makeup with gentle wiping.",
+      "description": "A soft, pre-moistened wipe glides comfortably over the skin, releasing a light, water-like cleansing solution that helps lift daily makeup and impurities. The skin is left feeling fresh and clean without a heavy, oily finish.",
       "attributes": [
-        "Texture: Clear, lightweight liquid",
-        "Experience: A clear, lightweight liquid saturates a cotton pad easily and removes daily makeup with gentle wiping."
+        "Format: Soft, pre-moistened plant-fiber wipe",
+        "Solution: Light, water-like micellar cleanser",
+        "After-feel: Fresh and non-greasy",
+        "Use: No-rinse design"
       ]
     },
     "customizationIntro": {
-      "heading": "Develop your own micellar makeup remover.",
-      "description": "Custom formula, texture, color, fragrance, capacity, packaging and label; MOQ and lead time confirmed per project. Sample development: 3–7 working days (estimate; subject to confirmation). Production: 7–30 days after formula and packaging approval (estimate)."
+      "heading": "Develop your own rose water micellar makeup remover wipes.",
+      "description": "Custom micellar cleansing solution, fragrance, wipe substrate (cotton or other plant-based fibers), sheet dimensions, thickness, embossing, saturation level, count per pack, resealable pouch or individual sachets, artwork and label; MOQ and lead time confirmed per project. Sample development: Confirmed after formula and wipe substrate selection. Production: Confirmed after formula, wipe substrate and pouch approval."
     },
     "customization": [
       {
-        "title": "Formula",
-        "description": "Custom formula and texture for your target market."
+        "title": "Cleansing Solution",
+        "description": "Custom formula, fragrance and saturation level."
       },
       {
-        "title": "Color & Fragrance",
-        "description": "Customize color and fragrance, subject to sample confirmation."
+        "title": "Wipe Substrate",
+        "description": "Cotton or other plant-based fibers; dimensions, thickness and embossing."
       },
       {
         "title": "Packaging",
-        "description": "Capacity, packaging and decoration options confirmed per project."
+        "description": "Count per pack, resealable pouch or individual sachets."
       },
       {
         "title": "Branding",
-        "description": "Logo, artwork and label customization."
+        "description": "Custom artwork and label."
       }
     ],
     "faq": [
       {
-        "question": "Can I customize the formula and packaging?",
-        "answer": "Custom formula, texture, color, fragrance, capacity, packaging and label; MOQ and lead time confirmed per project."
+        "question": "What can I customize?",
+        "answer": "Custom micellar cleansing solution, fragrance, wipe substrate (cotton or other plant-based fibers), sheet dimensions, thickness, embossing, saturation level, count per pack, resealable pouch or individual sachets, artwork and label; MOQ and lead time confirmed per project."
       },
       {
-        "question": "What does this product feel like?",
-        "answer": "A clear, lightweight liquid saturates a cotton pad easily and removes daily makeup with gentle wiping."
+        "question": "What does the product feel like?",
+        "answer": "A soft, pre-moistened wipe glides comfortably over the skin, releasing a light, water-like cleansing solution that helps lift daily makeup and impurities. The skin is left feeling fresh and clean without a heavy, oily finish."
       },
       {
-        "question": "What is the reference capacity?",
-        "answer": "Capacity to be confirmed"
+        "question": "What is the reference format?",
+        "answer": "30 wipes per pack (approx. 17.5 × 18.7 cm per wipe; customizable)"
       },
       {
-        "question": "What are the MOQ and sample lead time?",
-        "answer": "MOQ: 100 pcs, with final MOQ confirmed per project. Sample development: 3–7 working days (estimate; subject to confirmation)."
+        "question": "What is the MOQ?",
+        "answer": "Confirmed by wipe substrate and packaging specifications (packs)"
+      },
+      {
+        "question": "What is the sample development lead time?",
+        "answer": "Confirmed after formula and wipe substrate selection"
       },
       {
         "question": "What is the production lead time?",
-        "answer": "7–30 days after formula and packaging approval (estimate)"
-      },
-      {
-        "question": "Is the ingredient list the final production formula?",
-        "answer": "The ingredient list is a reference development direction. Final formula and performance are subject to sample confirmation."
+        "answer": "Confirmed after formula, wipe substrate and pouch approval"
       }
     ],
     "cta": {
-      "heading": "Develop Your Own Micellar Makeup Remover",
+      "heading": "Develop Your Own Rose Water Micellar Makeup Remover Wipes",
       "description": "Share your target market, quantity and packaging preferences with CareNova Lab.",
       "inquiryLabel": "Request a Sample",
       "projectLabel": "Get a Quote",
@@ -855,8 +855,8 @@ export const makeupRemoverDetails: Product[] = [
       "contactLabel": "Contact Our Team"
     },
     "seo": {
-      "title": "Micellar Makeup Remover OEM & ODM | CareNova Lab",
-      "description": "Develop a custom micellar makeup remover with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
+      "title": "Micellar Makeup Remover Wipes OEM & ODM | CareNova Lab",
+      "description": "Develop custom rose water micellar makeup remover wipes with CareNova Lab. Customize cleansing solution, wipe substrate, sheet count and resealable packaging for private label skincare.",
       "canonicalPath": "/products/skincare/makeup-removers/micellar-makeup-remover"
     }
   },
@@ -1147,5 +1147,4 @@ export const makeupRemoverDetails: Product[] = [
     }
   }
 ];
-
 

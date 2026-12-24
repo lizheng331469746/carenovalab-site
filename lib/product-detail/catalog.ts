@@ -1,4 +1,5 @@
 import { aminoAcidCleanser } from './amino-acid-cleanser';
+import { completedCleansers } from './completed-cleansers';
 import { foamingCleanser } from './foaming-cleanser';
 import { creamCleanser } from './cream-cleanser';
 import { ginsengCreamCleanser } from './ginseng-cream-cleanser';
@@ -25,6 +26,8 @@ export const catalogDetailOverrides: Record<string, Partial<Product>> = Object.f
 
 export function toMasterProduct(category: ProductCategory, group: ProductGroup, item: CatalogProduct): Product {
   const path = catalogProductPath(category, group, item);
+  const completed = completedCleansers.find(product => product.seo.canonicalPath === path);
+  if (completed) return completed;
   const details = item.details;
   const facts: Procurement = {
     moq: item.moq || 'Based on formula & packaging', size: details?.size || 'Custom options available',
@@ -129,3 +132,4 @@ export function getCatalogDetail(categorySlug: string, groupSlug: string, produc
   const product = group?.products.find(item => catalogSlug(item.name) === productSlug);
   return category && group && product ? toMasterProduct(category, group, product) : undefined;
 }
+

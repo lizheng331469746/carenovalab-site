@@ -517,10 +517,10 @@ export const productCategories: ProductCategory[] = rawProductCategories.map((ca
         (sourceName) => category.groups.find((group) => group.name === sourceName)?.products ?? []
       );
       const collectionProducts = launchCollection.filter(item => item.category === category.slug && item.group === name).map(item => item.product);
-      // Keep the verified FC-01 entry instead of replacing it with the generic seed card.
+      // Keep sheet-backed cleanser cards instead of overwriting them with seed placeholders.
       const seedProducts = getSeedProducts(name).filter(product => !(
         category.slug === 'skincare' && name === 'Facial Cleansers' &&
-        product.name === 'Amino Acid Cleanser' && existingProducts.some(item => item.name === product.name)
+        existingProducts.some(item => item.name === product.name)
       ));
       const products = [...existingProducts, ...seedProducts, ...collectionProducts];
       return {
@@ -534,4 +534,5 @@ export const productCategories: ProductCategory[] = rawProductCategories.map((ca
 export function getCategory(slug: string) {
   return productCategories.find((item) => item.slug === slug);
 }
+
 

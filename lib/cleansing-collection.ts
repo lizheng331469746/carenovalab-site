@@ -16,6 +16,7 @@ export const cleansingProducts: Product[] = [
 ];
 export const makeupRemoverProducts: Product[] = makeupRemoverDetails.map(product => ({
   name: product.name.replace(/^Private Label /, ''),
+  image: product.heroImage?.src,
   description: product.shortDescription ?? '',
   moq: product.quickInfo?.find(fact => fact.label === 'MOQ')?.value,
   tags: product.benefitTags
@@ -44,4 +45,3 @@ cleansingProducts[9].image = image('exfoliating-cleanser-01-main');
 cleansingProducts[9].moq = '100 pcs; final MOQ confirmed by project';
 cleansingProducts[7].image = image('lime-amino-cleanser-01-main');
 cleansingProducts[7].moq = '100 pcs; final MOQ confirmed by project';
-

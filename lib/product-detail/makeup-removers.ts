@@ -9,7 +9,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/centella-cleansing-milk-main.webp",
+        "alt": "Centella Cleansing Milk private label packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/centella-cleansing-milk-ingredients.webp",
+        "alt": "Centella Cleansing Milk ingredient and texture illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/centella-cleansing-milk-texture.webp",
+        "alt": "Centella Cleansing Milk texture close-up",
+        "type": "texture"
+      }
+    ],
     "shortDescription": "A soft cleansing milk concept featuring centella, panthenol and moisture-supporting ingredients. Designed for gentle daily makeup removal with a comfortable after-feel. Final formula and performance are subject to sample confirmation.",
     "benefitTags": [
       "Private Label",
@@ -142,7 +158,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Centella Cleansing Milk OEM & ODM | CareNova Lab",
       "description": "Develop a custom centella cleansing milk with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
-      "canonicalPath": "/products/skincare/makeup-removers/centella-cleansing-milk"
+      "canonicalPath": "/products/skincare/makeup-removers/centella-cleansing-milk",
+      "image": {
+        "src": "/images/products/makeup-removers/centella-cleansing-milk-main.webp",
+        "alt": "Centella Cleansing Milk private label packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/centella-cleansing-milk-main.webp",
+      "alt": "Centella Cleansing Milk private label packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/centella-cleansing-milk-ingredients.webp",
+      "alt": "Centella Cleansing Milk ingredient and texture illustration"
     }
   },
   {
@@ -152,7 +180,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/botanical-cleansing-oil-main.webp",
+        "alt": "Botanical Cleansing Oil private label packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/botanical-cleansing-oil-ingredients.webp",
+        "alt": "Botanical Cleansing Oil ingredient and texture illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/botanical-cleansing-oil-texture.webp",
+        "alt": "Botanical Cleansing Oil texture close-up",
+        "type": "texture"
+      }
+    ],
     "shortDescription": "A botanical cleansing oil concept with a silky blend of plant oils. The oil transforms into a milky emulsion when mixed with water for easy rinsing. Final formula and performance are subject to sample confirmation.",
     "benefitTags": [
       "Private Label",
@@ -285,7 +329,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Botanical Cleansing Oil OEM & ODM | CareNova Lab",
       "description": "Develop a custom botanical cleansing oil with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
-      "canonicalPath": "/products/skincare/makeup-removers/botanical-cleansing-oil"
+      "canonicalPath": "/products/skincare/makeup-removers/botanical-cleansing-oil",
+      "image": {
+        "src": "/images/products/makeup-removers/botanical-cleansing-oil-main.webp",
+        "alt": "Botanical Cleansing Oil private label packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/botanical-cleansing-oil-main.webp",
+      "alt": "Botanical Cleansing Oil private label packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/botanical-cleansing-oil-ingredients.webp",
+      "alt": "Botanical Cleansing Oil ingredient and texture illustration"
     }
   },
   {
@@ -295,7 +351,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/avocado-cleansing-oil-main.webp",
+        "alt": "Avocado Cleansing Oil private label packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/avocado-cleansing-oil-ingredients.webp",
+        "alt": "Avocado Cleansing Oil ingredient and texture illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/avocado-cleansing-oil-texture.webp",
+        "alt": "Avocado Cleansing Oil texture close-up",
+        "type": "texture"
+      }
+    ],
     "shortDescription": "An avocado-inspired cleansing oil concept combining lightweight plant oils with an emulsifying system for a fresh rinse-off finish. Final formula and performance are subject to sample confirmation.",
     "benefitTags": [
       "Private Label",
@@ -428,7 +500,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Avocado Cleansing Oil OEM & ODM | CareNova Lab",
       "description": "Develop a custom avocado cleansing oil with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
-      "canonicalPath": "/products/skincare/makeup-removers/avocado-cleansing-oil"
+      "canonicalPath": "/products/skincare/makeup-removers/avocado-cleansing-oil",
+      "image": {
+        "src": "/images/products/makeup-removers/avocado-cleansing-oil-main.webp",
+        "alt": "Avocado Cleansing Oil private label packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/avocado-cleansing-oil-main.webp",
+      "alt": "Avocado Cleansing Oil private label packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/avocado-cleansing-oil-ingredients.webp",
+      "alt": "Avocado Cleansing Oil ingredient and texture illustration"
     }
   },
   {
@@ -438,7 +522,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/heartleaf-cherry-blossom-twist-up-cleansing-balm-main.webp",
+        "alt": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm private label packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/heartleaf-cherry-blossom-twist-up-cleansing-balm-ingredients.webp",
+        "alt": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm ingredient and texture illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/heartleaf-cherry-blossom-twist-up-cleansing-balm-application.webp",
+        "alt": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm application on skin",
+        "type": "lifestyle"
+      }
+    ],
     "shortDescription": "An oil-based twist-up cleansing balm designed for convenient makeup removal without a separate spatula. The soft balm melts into oil during massage and emulsifies with water to lift away makeup, sunscreen and daily buildup. Heartleaf and cherry blossom extracts complement nourishing botanical oils for a comfortable cleansing experience. Formula, texture and twist-up packaging can be customized for private label skincare collections.",
     "benefitTags": [
       "Private Label",
@@ -569,7 +669,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Twist-Up Cleansing Balm OEM & ODM | CareNova Lab",
       "description": "Develop a private label twist-up cleansing balm with heartleaf, cherry blossom and botanical oils. Customize formula, texture and dispensing packaging with CareNova Lab.",
-      "canonicalPath": "/products/skincare/makeup-removers/cleansing-balm"
+      "canonicalPath": "/products/skincare/makeup-removers/cleansing-balm",
+      "image": {
+        "src": "/images/products/makeup-removers/heartleaf-cherry-blossom-twist-up-cleansing-balm-main.webp",
+        "alt": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm private label packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/heartleaf-cherry-blossom-twist-up-cleansing-balm-main.webp",
+      "alt": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm private label packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/heartleaf-cherry-blossom-twist-up-cleansing-balm-ingredients.webp",
+      "alt": "Heartleaf & Cherry Blossom Twist-Up Cleansing Balm ingredient and texture illustration"
     }
   },
   {
@@ -579,7 +691,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/cleansing-oil-main.webp",
+        "alt": "Cleansing Oil private label packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/cleansing-oil-ingredients.webp",
+        "alt": "Cleansing Oil ingredient and texture illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/cleansing-oil-texture.webp",
+        "alt": "Cleansing Oil texture close-up",
+        "type": "texture"
+      }
+    ],
     "shortDescription": "An emulsifying cleansing oil concept using a blend of plant oils. Massage onto dry skin to dissolve makeup, then add water to rinse. Final formula and performance are subject to sample confirmation.",
     "benefitTags": [
       "Private Label",
@@ -712,7 +840,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Cleansing Oil OEM & ODM | CareNova Lab",
       "description": "Develop a custom cleansing oil with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
-      "canonicalPath": "/products/skincare/makeup-removers/cleansing-oil"
+      "canonicalPath": "/products/skincare/makeup-removers/cleansing-oil",
+      "image": {
+        "src": "/images/products/makeup-removers/cleansing-oil-main.webp",
+        "alt": "Cleansing Oil private label packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/cleansing-oil-main.webp",
+      "alt": "Cleansing Oil private label packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/cleansing-oil-ingredients.webp",
+      "alt": "Cleansing Oil ingredient and texture illustration"
     }
   },
   {
@@ -722,7 +862,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/rose-water-micellar-makeup-remover-wipes-main.webp",
+        "alt": "Rose Water Micellar Makeup Remover Wipes private label packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/rose-water-micellar-makeup-remover-wipes-ingredients.webp",
+        "alt": "Rose Water Micellar Makeup Remover Wipes ingredient and texture illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/rose-water-micellar-makeup-remover-wipes-application.webp",
+        "alt": "Rose Water Micellar Makeup Remover Wipes application on skin",
+        "type": "lifestyle"
+      }
+    ],
     "shortDescription": "Pre-moistened facial cleansing wipes infused with a lightweight rose-inspired micellar cleansing solution. Designed to gently lift daily makeup, excess oil and impurities while leaving skin feeling fresh and comfortable. The ready-to-use format is ideal for travel, everyday cleansing and on-the-go skincare. Customize the cleansing solution, wipe substrate and packaging for your private label collection.",
     "benefitTags": [
       "Private Label",
@@ -857,7 +1013,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Micellar Makeup Remover Wipes OEM & ODM | CareNova Lab",
       "description": "Develop custom rose water micellar makeup remover wipes with CareNova Lab. Customize cleansing solution, wipe substrate, sheet count and resealable packaging for private label skincare.",
-      "canonicalPath": "/products/skincare/makeup-removers/micellar-makeup-remover"
+      "canonicalPath": "/products/skincare/makeup-removers/micellar-makeup-remover",
+      "image": {
+        "src": "/images/products/makeup-removers/rose-water-micellar-makeup-remover-wipes-main.webp",
+        "alt": "Rose Water Micellar Makeup Remover Wipes private label packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/rose-water-micellar-makeup-remover-wipes-main.webp",
+      "alt": "Rose Water Micellar Makeup Remover Wipes private label packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/rose-water-micellar-makeup-remover-wipes-ingredients.webp",
+      "alt": "Rose Water Micellar Makeup Remover Wipes ingredient and texture illustration"
     }
   },
   {
@@ -867,7 +1035,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/plant-butter-cleansing-balm-main.webp",
+        "alt": "Plant butter cleansing balm packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/plant-butter-cleansing-balm-ingredients.webp",
+        "alt": "Plant butter cleansing balm ingredient illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/plant-butter-cleansing-balm-texture.webp",
+        "alt": "Plant butter cleansing balm texture close-up",
+        "type": "texture"
+      }
+    ],
     "shortDescription": "A creamy cleansing milk concept with sweet almond oil and moisturizing ingredients. Designed for comfortable daily removal of light makeup. Final formula and performance are subject to sample confirmation.",
     "benefitTags": [
       "Private Label",
@@ -1000,7 +1184,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Cleansing Milk OEM & ODM | CareNova Lab",
       "description": "Develop a custom cleansing milk with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
-      "canonicalPath": "/products/skincare/makeup-removers/cleansing-milk"
+      "canonicalPath": "/products/skincare/makeup-removers/cleansing-milk",
+      "image": {
+        "src": "/images/products/makeup-removers/plant-butter-cleansing-balm-main.webp",
+        "alt": "Plant butter cleansing balm packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/plant-butter-cleansing-balm-main.webp",
+      "alt": "Plant butter cleansing balm packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/plant-butter-cleansing-balm-ingredients.webp",
+      "alt": "Plant butter cleansing balm ingredient illustration"
     }
   },
   {
@@ -1010,7 +1206,23 @@ export const makeupRemoverDetails: Product[] = [
     "subcategory": "Makeup Removers",
     "template": "mb-launch",
     "demo": false,
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/products/makeup-removers/acerola-cleansing-balm-main.webp",
+        "alt": "Pink cleansing balm packaging",
+        "type": "hero"
+      },
+      {
+        "src": "/images/products/makeup-removers/acerola-cleansing-balm-ingredients.webp",
+        "alt": "Pink cleansing balm ingredient illustration",
+        "type": "ingredient"
+      },
+      {
+        "src": "/images/products/makeup-removers/acerola-cleansing-balm-texture.webp",
+        "alt": "Pink cleansing balm texture close-up",
+        "type": "texture"
+      }
+    ],
     "shortDescription": "A pomegranate-inspired cleansing balm concept with plant oils and butters. A soft pink appearance is proposed for development and requires color stability testing. Final formula and performance are subject to sample confirmation.",
     "benefitTags": [
       "Private Label",
@@ -1143,8 +1355,19 @@ export const makeupRemoverDetails: Product[] = [
     "seo": {
       "title": "Pomegranate Cleansing Balm OEM & ODM | CareNova Lab",
       "description": "Develop a custom pomegranate cleansing balm with CareNova Lab. Explore private label formulation, packaging and OEM/ODM options.",
-      "canonicalPath": "/products/skincare/makeup-removers/pomegranate-cleansing-balm"
+      "canonicalPath": "/products/skincare/makeup-removers/pomegranate-cleansing-balm",
+      "image": {
+        "src": "/images/products/makeup-removers/acerola-cleansing-balm-main.webp",
+        "alt": "Pink cleansing balm packaging"
+      }
+    },
+    "heroImage": {
+      "src": "/images/products/makeup-removers/acerola-cleansing-balm-main.webp",
+      "alt": "Pink cleansing balm packaging"
+    },
+    "textureImage": {
+      "src": "/images/products/makeup-removers/acerola-cleansing-balm-ingredients.webp",
+      "alt": "Pink cleansing balm ingredient illustration"
     }
   }
 ];
-

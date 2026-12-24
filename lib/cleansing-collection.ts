@@ -1,4 +1,5 @@
 import type { Product } from './products';
+import { makeupRemoverDetails } from './product-detail/makeup-removers';
 const image = (name: string) => `/images/products/cleansing/${name}.webp`;
 const make = (name: string, slug: string, description: string, texture: string, moq = '1,000 pcs起', size = 'Custom options available'): Product => ({ name, description, image: image(`${slug}-01-main`), tags: ['Facial Cleanser', 'OEM / ODM', 'Formula direction'], moq, details: { overview: description, highlights: [{ title: 'Formula direction', description: 'A development concept based on the reference ingredient direction. Final composition and performance require sample confirmation.' }, { title: 'Sensory profile', description: texture }, { title: 'Private label ready', description: 'Customize formula, texture, color, fragrance, capacity, packaging and label for your target market.' }], texture, sensoryExperience: texture, size, packaging: 'Custom packaging, capacity, decoration and label artwork are available; final options are confirmed by project.', ingredientDirection: 'Reference INCI and key ingredients are provided for development direction only; they do not represent a factory-confirmed formula.', customization: ['Formula, texture, color and fragrance', 'Capacity, packaging and decoration', 'Brand artwork, label and market documentation'] } });
 export const cleansingProducts: Product[] = [
@@ -13,7 +14,12 @@ export const cleansingProducts: Product[] = [
   make('Gel Cleanser', 'gel-cleanser', 'A refreshing gel cleanser development concept with tea tree oil and betaine salicylate.', 'A clear gel spreads smoothly and develops into a light, fresh lather.', '1,000 pcs起', '150 ml（对标规格，定制待确认）'),
   make('Exfoliating Cleanser', 'exfoliating-cleanser', 'An exfoliating gel cleanser development concept combining AHA, BHA and PHA with a mild foaming base.', 'A smooth gel lathers lightly and rinses clean, with no scrub particles direction.', '1,000 pcs起', '236 / 473 ml（对标规格，定制待确认）')
 ];
-export const makeupRemoverProducts: Product[] = [];
+export const makeupRemoverProducts: Product[] = makeupRemoverDetails.map(product => ({
+  name: product.name.replace(/^Private Label /, ''),
+  description: product.shortDescription ?? '',
+  moq: product.quickInfo?.find(fact => fact.label === 'MOQ')?.value,
+  tags: product.benefitTags
+}));
 
 // Keep the remaining catalog cards on their existing, already-published asset names.
 // The uploaded detail images remain available on each product page.

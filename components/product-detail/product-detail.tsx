@@ -64,12 +64,12 @@ function OverviewAndTexture({ product }: { product: Product }) {
   return <section id="product-overview" aria-labelledby="product-overview-title" className={styles.combinedSection}>
     <span className="eyebrow">Product Overview · Texture &amp; Experience</span>
     <h2 id="product-overview-title">Product Overview &amp; Texture</h2>
-    <div className={styles.combinedDetail}>
+    <div className={product.textureImage?.src ? styles.combinedDetail : styles.textOnlySection}>
       <div className={styles.combinedCopy}><h3 className={styles.editorial}>{overview?.heading}</h3><p>{overview?.description}</p>
         <h3 className={styles.editorial}>Texture &amp; Experience</h3>
         <dl className={styles.textureFacts}>{textureRows.map(([label, value]) => <div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>
       </div>
-      <div className={styles.combinedImage}>{product.textureImage?.src && <ProductMedia image={product.textureImage} />}</div>
+      {product.textureImage?.src && <div className={styles.combinedImage}><ProductMedia image={product.textureImage} /></div>}
     </div>
     <p className={styles.sensoryExperience}><strong>Sensory Experience:</strong> {sensoryText}</p>
   </section>;
@@ -124,6 +124,7 @@ export function ManufacturingSupport({ data }: { data: Manufacturing }) {
 export function ProductDetail({ product: input }: { product: Product }) {
   const product = displayProduct(input);
   const isMbLaunchProduct = product.template === 'mb-launch' || product.slug === 'pdrn-glutathione-capsule-foam-cleanser' || product.subcategory === 'Cleansers' || product.subcategory === 'Facial Cleansers';
+  const textOnlyHero = product.subcategory === 'Makeup Removers' && !product.heroImage?.src && !product.gallery?.some(image => image.src);
   const faq = (product.faq ?? []).filter(item => item.question.trim() && item.answer.trim());
   const overview = product.overview;
   const texture = product.texture;
@@ -131,8 +132,8 @@ export function ProductDetail({ product: input }: { product: Product }) {
     {faq.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqJsonLd({ ...product, faq }) }} />}
     <div className="container">
       <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span>/</span><Link href="/products">Products</Link><span>/</span><span aria-current="page">{product.name}</span></nav>
-      <section className={styles.hero} aria-labelledby="product-title">
-        <ProductGallery key={product.slug} product={product} />
+      <section className={textOnlyHero ? `${styles.hero} ${styles.heroWithoutImages}` : styles.hero} aria-labelledby="product-title">
+        {!textOnlyHero && <ProductGallery key={product.slug} product={product} />}
         <div className={styles.heroCopy}>
           <span className="eyebrow">{[product.category, product.subcategory].filter(Boolean).join(' · ')}</span>
           <h1 id="product-title">{product.name}</h1>{product.shortDescription && <p className={styles.lead}>{product.shortDescription}</p>}
@@ -177,6 +178,7 @@ export function ProductDetail({ product: input }: { product: Product }) {
     </div>
   </article>;
 }
+
 
 
 

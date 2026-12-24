@@ -1,4 +1,6 @@
 .page { background: #fff; padding-bottom: 80px; overflow-wrap: anywhere; }
+.hero.heroWithoutImages { grid-template-columns: minmax(0, 1fr); max-width: 900px; }
+.heroWithoutImages .heroCopy h1 { max-width: 30ch; }
 .breadcrumb { display: flex; flex-wrap: wrap; gap: 10px; padding-block: 28px; font-size: .82rem; color: var(--muted); }
 .breadcrumb a:hover, .explore:hover { text-decoration: underline; }
 .hero { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 52px); align-items: center; padding: 8px 0 48px; }
@@ -120,4 +122,5 @@
   .cta { border-radius: 20px; }
   .page { padding-bottom: 90px; }
 }
+
 

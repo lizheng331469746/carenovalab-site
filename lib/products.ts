@@ -522,7 +522,9 @@ export const productCategories: ProductCategory[] = rawProductCategories.map((ca
         category.slug === 'skincare' && name === 'Facial Cleansers' &&
         existingProducts.some(item => item.name === product.name)
       ));
-      const products = [...existingProducts, ...seedProducts, ...collectionProducts];
+      const products = category.slug === 'skincare' && name === 'Makeup Removers'
+        ? makeupRemoverProducts
+        : [...existingProducts, ...seedProducts, ...collectionProducts];
       return {
         name,
         products: [...new Map(products.map((product) => [product.name, product])).values()],

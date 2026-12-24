@@ -1,5 +1,7 @@
 import { aminoAcidCleanser } from './amino-acid-cleanser';
 import { foamingCleanser } from './foaming-cleanser';
+import { creamCleanser } from './cream-cleanser';
+import { ginsengCreamCleanser } from './ginseng-cream-cleanser';
 import { launchCollection } from '@/lib/launch-collection';
 import { productCategories, type Product as CatalogProduct, type ProductCategory, type ProductGroup } from '@/lib/products';
 import { asset } from '@/lib/assets';
@@ -110,6 +112,8 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
   };
   if (path === aminoAcidCleanser.seo.canonicalPath) return aminoAcidCleanser;
   if (path === foamingCleanser.seo.canonicalPath) return foamingCleanser;
+  if (path === creamCleanser.seo.canonicalPath) return creamCleanser;
+  if (path === ginsengCreamCleanser.seo.canonicalPath) return ginsengCreamCleanser;
   return { ...product, ...catalogDetailOverrides[path] };
 }
 

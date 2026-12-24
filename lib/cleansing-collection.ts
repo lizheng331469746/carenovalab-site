@@ -25,3 +25,5 @@ cleansingProducts[2].image = image('cream-cleanser-01-main');
 cleansingProducts[2].moq = '100 pcs; final MOQ confirmed by project';
 cleansingProducts[3].image = image('ginseng-cream-cleanser-01-main');
 cleansingProducts[3].moq = '100 pcs; final MOQ confirmed by project';
+cleansingProducts[4].image = image('golden-pearl-cleanser-01-main');
+cleansingProducts[4].moq = '100 pcs; final MOQ confirmed by project';

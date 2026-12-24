@@ -3,6 +3,8 @@ import { foamingCleanser } from './foaming-cleanser';
 import { creamCleanser } from './cream-cleanser';
 import { ginsengCreamCleanser } from './ginseng-cream-cleanser';
 import { goldenPearlCleanser } from './golden-pearl-cleanser';
+import { aminoAcidCleansingNectar } from './amino-acid-cleansing-nectar';
+import { goldenSilkCleanser } from './golden-silk-cleanser';
 import { launchCollection } from '@/lib/launch-collection';
 import { productCategories, type Product as CatalogProduct, type ProductCategory, type ProductGroup } from '@/lib/products';
 import { asset } from '@/lib/assets';
@@ -116,6 +118,8 @@ export function toMasterProduct(category: ProductCategory, group: ProductGroup, 
   if (path === creamCleanser.seo.canonicalPath) return creamCleanser;
   if (path === ginsengCreamCleanser.seo.canonicalPath) return ginsengCreamCleanser;
   if (path === goldenPearlCleanser.seo.canonicalPath) return goldenPearlCleanser;
+  if (path === aminoAcidCleansingNectar.seo.canonicalPath) return aminoAcidCleansingNectar;
+  if (path === goldenSilkCleanser.seo.canonicalPath) return goldenSilkCleanser;
   return { ...product, ...catalogDetailOverrides[path] };
 }
 

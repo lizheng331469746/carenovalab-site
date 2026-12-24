@@ -31,3 +31,5 @@ cleansingProducts[5].image = image('amino-acid-cleansing-nectar-01-main');
 cleansingProducts[5].moq = '100 pcs; final MOQ confirmed by project';
 cleansingProducts[6].image = image('golden-silk-cleanser-01-main');
 cleansingProducts[6].moq = '100 pcs; final MOQ confirmed by project';
+cleansingProducts[8].image = image('gel-cleanser-01-main');
+cleansingProducts[8].moq = '100 pcs; final MOQ confirmed by project';
